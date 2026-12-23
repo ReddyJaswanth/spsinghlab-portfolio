@@ -1,0 +1,15 @@
+{
+  "name": "sps-labs-portfolio",
+  "version": "2.0.0",
+  "description": "SPS Labs — Organic Synthesis & Catalysis Lab, CSIR-IICT Hyderabad. Static pre-rendered portfolio with custom 3D molecular rendering.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "preview": "node scripts/dev.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
