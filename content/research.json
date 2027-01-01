@@ -1,0 +1,238 @@
+{
+  "heading": "Functional π-conjugated molecules",
+  "leadSuffix": "Synthesis, spectroscopy and computation connect molecular structure to optical, electronic and redox behaviour.",
+  "overviewParagraphs": [
+    "Research in the Organic Synthesis & Catalysis Lab centres on the rational design of π-conjugated molecules whose optical, electronic and redox properties can be tuned at the molecular level. Structure–property relationships established through synthesis, spectroscopy and computation guide each new generation of materials.",
+    "Over the past two decades, the group has developed metal-free and ruthenium sensitizers for dye-sensitized solar cells, fullerene and non-fullerene acceptors for organic photovoltaics, and dopant-free hole-transport materials that improve both the efficiency and the operational stability of perovskite solar cells. Recent work extends these materials to indoor photovoltaics for self-powered electronics.",
+    "In parallel, the group develops visible-light photoredox and photocatalyst-free methodologies for C–H functionalisation and C–N bond formation, and BODIPY-based fluorophores for sensing and bioimaging. BODIPY probes for mitochondrial tracking developed in the laboratory have been licensed to Tokyo Chemical Industry (TCI), Japan."
+  ],
+  "licensing": {
+    "kicker": "Licensing · Tokyo Chemical Industry (TCI), Japan",
+    "title": "BODIPY fluorophores for mitochondrial tracking",
+    "description": "Probes developed in the group were licensed to Tokyo Chemical Industry, Japan, under a non-exclusive technology licence."
+  },
+  "themes": [
+    {
+      "slug": "organic-solar-cells",
+      "num": "01",
+      "title": "Organic & indoor photovoltaics",
+      "category": "Solar & energy",
+      "molId": "dpa-sensitizer",
+      "metric": "34% Indoor PCE",
+      "wavelength": "λ_abs 410–620 nm",
+      "summary": "Design and synthesis of donor–π–acceptor sensitizers and non-fullerene small-molecule acceptors with tailored absorption profiles and frontier orbital energies for dye-sensitized and bulk-heterojunction solar cells under solar and indoor illumination.",
+      "overview": [
+        "Dye-sensitized (DSSC) and bulk-heterojunction organic solar cells (OSC) convert light to electricity using molecular semiconductors rather than crystalline silicon. Because the absorption onset, molar absorptivity, HOMO/LUMO energies and solid-state packing of these molecules can be controlled synthetically, the active layer can be matched either to the AM 1.5G solar spectrum or to the narrow emission bands of white LEDs and fluorescent tubes (typically 200–1000 lux). Indoor photovoltaics of this kind are a practical power source for self-powered sensors and Internet-of-Things devices.",
+        "The group designs sensitizers and electron acceptors, establishes structure–property relationships through optical, electrochemical and computational (DFT/TD-DFT) characterisation, and evaluates the materials in devices with national and international partners."
+      ],
+      "approach": [
+        "Molecular engineering of donor units, π-spacers and anchoring groups to tune intramolecular charge transfer, light-harvesting efficiency, energy-level alignment and dye aggregation on TiO₂.",
+        "Direct C–H arylation in place of Stille and Suzuki couplings, which shortens syntheses and avoids organotin and boronic-acid intermediates.",
+        "Indoor photovoltaics: sensitizers matched to white-LED emission and paired with copper(I/II) redox electrolytes to minimise voltage losses.",
+        "Processing from non-halogenated solvents, so that active layers can be manufactured using more environmentally friendly processes."
+      ],
+      "currentWork": "Recent work reports arylamine-based D–π–A sensitizers that reach power-conversion efficiencies of around 34% under indoor illumination, and conformationally locked non-fused acceptors prepared by direct C–H arylation.",
+      "significance": "Molecular photovoltaics with spectrally tunable absorption can be optimised for the narrow-band emission of indoor LEDs, providing autonomous power for low-consumption sensors and Internet-of-Things devices.",
+      "tags": [
+        "Donor–π–acceptor sensitizers",
+        "Arylamines",
+        "Fused and non-fused acceptors",
+        "TiO₂",
+        "Copper(I/II) electrolytes",
+        "Direct C–H arylation",
+        "DFT / TD-DFT",
+        "Non-halogenated solvents"
+      ],
+      "keyResult": "Arylamine sensitizers reach about 34% power-conversion efficiency under indoor illumination.",
+      "coauthors": "Derangula Venkateswarlu, Andrew Simon George, Nagaraj Sabarinathan, Suraj Soman, Upendra Kumar Pandey, Kamatham Narayanaswamy, Ganesh Datt Sharma",
+      "paperDois": [
+        "10.1002/adsu.70663",
+        "10.1021/acsaem.6c00132",
+        "10.1021/acsaem.5c02826",
+        "10.1039/d5ta00443h",
+        "10.1039/d5se00293a",
+        "10.1039/d5se00325c",
+        "10.1002/solr.202400749",
+        "10.1039/d4se00998c"
+      ]
+    },
+    {
+      "slug": "perovskite-hole-transport",
+      "num": "02",
+      "title": "Perovskite solar cells & hole-transport materials",
+      "category": "Solar & energy",
+      "molId": "dbc-pyrene",
+      "metric": "~25% Device PCE",
+      "wavelength": "Dopant-free HTM",
+      "summary": "Development of dopant-free small-molecule hole-transport materials with aligned HOMO levels and defect-passivating functional groups, designed to improve charge extraction and operational stability in metal-halide perovskite solar cells.",
+      "overview": [
+        "Metal-halide perovskite solar cells combine low-temperature solution processing with power-conversion efficiencies comparable to those of crystalline silicon. Their long-term stability depends strongly on the charge-selective layers at the perovskite interfaces, in particular the hole-transport material (HTM), which must extract holes efficiently, block electrons and protect the absorber from moisture and ion migration.",
+        "The benchmark HTM, spiro-OMeTAD, requires a multi-step synthesis and hygroscopic Li-TFSI/tBP dopants that accelerate device degradation. The group develops dopant-free alternatives with suitable HOMO energies, high hole mobility and good film-forming properties, incorporating Lewis-basic groups that coordinate under-coordinated Pb²⁺ at the perovskite surface and thereby passivate defects."
+      ],
+      "approach": [
+        "Design and synthesis of small-molecule HTMs based on pyrene, dibenzo[g,p]chrysene (DBC), porphyrin, bifluorenylidene, carbazole and phenothiazine cores.",
+        "Dopant-free HTMs with intrinsic hole mobility sufficient for efficient extraction without hygroscopic additives.",
+        "Interfacial passivation: functional groups that simultaneously transport holes and passivate surface trap states, reducing non-radiative recombination.",
+        "Surface chemistry of perovskite nanocrystals for photo-responsive devices."
+      ],
+      "currentWork": "Recent HTMs from the group, including a DBC–pyrene design published in Small (2026) and bifluorenylidene-based materials (~25% PCE), give efficient perovskite solar cells with improved operational stability.",
+      "significance": "The cost and dopant-induced degradation of spiro-OMeTAD remain obstacles to commercial perovskite photovoltaics; synthetically accessible, intrinsically stable hole-transport layers address both.",
+      "tags": [
+        "Pyrene",
+        "Dibenzo[g,p]chrysene (DBC)",
+        "Porphyrin",
+        "Bifluorenylidene",
+        "Carbazole",
+        "Phenothiazine",
+        "Dopant-free layers",
+        "Lewis-basic passivation",
+        "Perovskite nanocrystals"
+      ],
+      "keyResult": "DBC–pyrene and bifluorenylidene materials show improved stability; a bifluorenylidene-naph material enables about 25% efficient, stable devices.",
+      "coauthors": "Birsen Sahin, Nagaraj Sabarinathan, Murat Ebiç, Phani Kumar Kodali, Vinay Kumar, Bommaramoni Yadagiri, Dinabandhu Patra",
+      "paperDois": [
+        "10.1002/smll.202514809",
+        "10.1039/d5el00203f",
+        "10.1039/d6qm00698a",
+        "10.1021/acsanm.5c02000",
+        "10.1039/d5ta04837k",
+        "10.1039/d5se00293a",
+        "10.1039/d5se00078e",
+        "10.1021/acsanm.4c02311"
+      ]
+    },
+    {
+      "slug": "photoredox-catalysis",
+      "num": "03",
+      "title": "Photoredox catalysis",
+      "category": "Catalysis & synthesis",
+      "molId": "perovskite",
+      "metric": "Visible-Light C–H / C–N",
+      "wavelength": "420–470 nm LED",
+      "summary": "Development of metal-free organic and fullerene-based photoredox catalysts, and photocatalyst-free visible-light methods, for C–H functionalisation, C–N bond formation and the synthesis of heterocycles under ambient conditions.",
+      "overview": [
+        "Photoredox catalysis uses visible light to generate open-shell intermediates — radicals and radical ions — through single-electron transfer or energy transfer from an excited photocatalyst. This enables bond constructions at room temperature that would otherwise require elevated temperatures, stoichiometric oxidants or precious-metal catalysts, and shortens synthetic routes to heterocycles and functional materials.",
+        "The group designs organic and fullerene-based photocatalysts with tuned excited-state redox potentials as alternatives to iridium and ruthenium polypyridyl complexes. It also develops photocatalyst-free transformations that proceed through photoactive electron donor–acceptor (EDA) complexes or direct excitation of the substrate."
+      ],
+      "approach": [
+        "Visible-light photoredox catalysis for C(sp²)–H and C(sp³)–H functionalisation and C–N bond formation.",
+        "Organic photocatalysts: metal-free dyes designed in-house with tunable excited-state potentials, replacing Ir and Ru complexes.",
+        "Transition-metal-catalysed C–H activation and cross-coupling (Ru, Pd, Ni, Co).",
+        "Photoinduced borylation and radical cascade cyclisations for the construction of N- and O-heterocycles."
+      ],
+      "currentWork": "The group is developing new organic photocatalysts and visible-light-mediated cascade reactions, including routes to heterocyclic scaffolds such as pyrazolidinones of interest in medicinal chemistry.",
+      "significance": "Visible-light catalysis replaces stoichiometric oxidants, elevated temperatures and scarce iridium or ruthenium complexes, giving shorter and more sustainable routes to pharmaceutical and fine-chemical intermediates.",
+      "tags": [
+        "Organic dyes",
+        "Fullerenes (C₇₀)",
+        "Electron donor–acceptor complexes",
+        "Direct substrate excitation",
+        "Photoredox C–H activation",
+        "Photoinduced borylation",
+        "Radical cascade cyclisation",
+        "Ru, Pd, Ni, Co coupling"
+      ],
+      "keyResult": "Visible-light routes to heterocyclic scaffolds, including pyrazolidinones, oxazolidines and pyrrolo[2,1-a]isoquinolines.",
+      "coauthors": "Venkatesh Murugesh, Ganesh Udari, A. Jansi Rani, Balasubramanian Sridhar, Vinay Kumar, Bommaramoni Yadagiri, Priksha Rana",
+      "paperDois": [
+        "10.1039/d5cc00420a",
+        "10.1039/d5ob00497g",
+        "10.1002/cptc.202400069",
+        "10.1002/ejoc.202301187",
+        "10.1002/adsc.202300889",
+        "10.1002/chem.202203354",
+        "10.1039/d2cc05811a",
+        "10.1016/j.ccr.2022.214698"
+      ]
+    },
+    {
+      "slug": "dyes-and-sensors",
+      "num": "04",
+      "title": "Fluorescent dyes & chemical sensors",
+      "category": "Dyes & sensing",
+      "molId": "bodipy",
+      "metric": "TCI-Licensed Probes",
+      "wavelength": "λ_em 512–740 nm (NIR)",
+      "summary": "Design of BODIPY, aza-BODIPY, azaborine and aggregation-induced-emission fluorophores whose emission is selectively quenched or enhanced by a target analyte, for chemosensing and organelle-targeted bioimaging.",
+      "overview": [
+        "Fluorophores whose emission responds selectively to a target analyte form the basis of optical chemosensors and bioimaging agents. The boron-dipyrromethene (BODIPY) scaffold combines high fluorescence quantum yields, narrow emission bands and good photostability with versatile functionalisation at the meso, α and β positions; aza-substitution and π-extension shift absorption and emission into the near-infrared (NIR), where tissue penetration is greater.",
+        "The group designs BODIPY, aza-BODIPY, azaborine and aggregation-induced-emission (AIE) chromophores for detecting nitroaromatic explosives and metal ions, for mechanochromic luminescent materials, and for organelle-targeted imaging. BODIPY probes for mitochondrial tracking developed in the group have been licensed to Tokyo Chemical Industry (TCI), Japan."
+      ],
+      "approach": [
+        "BODIPY, aza-BODIPY and azaborine fluorophores with emission tunable from the visible into the NIR.",
+        "Aggregation-induced emission: tetraphenylethylene-functionalised dyes that are emissive in the solid state, for sensing in films and aggregates.",
+        "Turn-off and turn-on probes operating through photoinduced electron transfer (PET), intramolecular charge transfer (ICT) and analyte-induced quenching, for nitroaromatics, metal ions and biologically relevant analytes.",
+        "Porphyrin and phthalocyanine chromophores for light-harvesting and photodynamic applications."
+      ],
+      "currentWork": "Recent work includes tetraphenylethylene-functionalised azaborines for sensitive turn-off detection of nitroaromatics (Microchemical Journal, 2026) and new near-infrared emitters.",
+      "significance": "Fluorescent chemosensors enable rapid, low-cost detection of nitroaromatic explosives and toxic metal ions, and photostable probes allow imaging of subcellular structures such as mitochondria in living cells.",
+      "tags": [
+        "BODIPY",
+        "Aza-BODIPY",
+        "Azaborines",
+        "Tetraphenylethylene dyes",
+        "Porphyrins & phthalocyanines",
+        "Aggregation-induced emission",
+        "Photoinduced electron transfer",
+        "Intramolecular charge transfer",
+        "Turn-on / turn-off sensing"
+      ],
+      "keyResult": "Tetraphenylethylene-functionalised azaborines give sensitive turn-off detection of nitroaromatics. Mitochondrial-tracking BODIPY probes were licensed to Tokyo Chemical Industry.",
+      "coauthors": "Megha Singh, Lal Chand, Phani Kumar Kodali, Tumpa Gorai, B. Sridhar, Praveen Kumar Singh, Poulomi Majumdar",
+      "paperDois": [
+        "10.1016/j.microc.2026.118538",
+        "10.1016/j.jphotochem.2025.116653",
+        "10.1002/asia.202400807",
+        "10.1039/d3ma01045g",
+        "10.1021/acsabm.3c00440",
+        "10.1016/j.ccr.2022.214698",
+        "10.1016/j.saa.2022.121131",
+        "10.1016/j.ccr.2021.214193"
+      ]
+    },
+    {
+      "slug": "nanohoops",
+      "num": "05",
+      "title": "Nanohoops & macrocycles",
+      "category": "Nanohoops & macrocycles",
+      "molId": "nanohoop",
+      "metric": "Radial π-Conjugation",
+      "wavelength": "Cyclic vs Linear",
+      "summary": "Synthesis of strained cyclic π-conjugated systems and donor–acceptor macrocycles, and comparison with their linear analogues to establish how cyclisation, ring size and connectivity govern frontier orbital energies, photophysics and charge transport.",
+      "overview": [
+        "Cyclic π-conjugated molecules — nanohoops such as cycloparaphenylenes, and shape-persistent macrocycles — have properties that their linear counterparts lack: size-dependent HOMO–LUMO gaps, strain-induced changes in frontier orbital energies, radially oriented π-surfaces and well-defined cavities for host–guest chemistry.",
+        "The group synthesises donor–acceptor macrocycles and nanohoops and compares them directly with their linear analogues. These comparisons establish how cyclisation, connectivity and bridging affect excited-state behaviour, charge transport and supramolecular organisation."
+      ],
+      "approach": [
+        "Synthesis of π-conjugated donor–acceptor macrocycles and nanohoops.",
+        "Structure–property studies comparing cyclic and linear analogues: absorption and emission, excited-state dynamics, solid-state packing and intramolecular charge transfer.",
+        "Ambipolar macrocycles (e.g. spiro-xanthene/carbazole systems) capable of transporting both holes and electrons.",
+        "Effects of connectivity and dual bridging on electronic structure and conformational rigidity."
+      ],
+      "currentWork": "Current work includes “Cyclization matters”, a 2026 comparison of a donor–acceptor macrocycle with its linear analogue, and studies of connectivity and dual bridging in nanohoops.",
+      "significance": "Cyclic conjugation offers size-dependent optoelectronic properties, radially oriented π-systems and defined cavities for host–guest binding — design parameters not accessible in linear oligomers, with applications in organic electronics.",
+      "tags": [
+        "Cycloparaphenylenes",
+        "Donor–acceptor macrocycles",
+        "Spiro-xanthene / carbazole macrocycles",
+        "Cyclic vs linear comparisons",
+        "Absorption & emission",
+        "Excited-state dynamics",
+        "Solid-state packing",
+        "Host–guest studies"
+      ],
+      "keyResult": "An ambipolar macrocycle, plus systematic studies of cyclic versus linear structures and dual bridging.",
+      "coauthors": "Deepak Kumar, Kirandeep Kaur, Phani Kumar Kodali, Sairathna Choppella, Tarun, Upendra Kumar Pandey",
+      "paperDois": [
+        "10.1002/asia.70901",
+        "10.1039/d6qm00200e",
+        "10.1039/d4cc03440f",
+        "10.1002/adsc.202300889",
+        "10.1002/chem.202203354",
+        "10.1039/c6qm00264a",
+        "10.1039/c3cp53613k",
+        "10.1155/2011/520848"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "year": 2021,
+  "papers": [
+    {
+      "id": "W3209845349",
+      "year": 2021,
+      "title": "A novel perylenediimide molecule: Synthesis, structural property relationship and nanoarchitectonics",
+      "authors": [
+        "Afzal Siddiqui",
+        "Sachin R. Thawarkar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Solid State Chemistry",
+      "url": "https://doi.org/10.1016/j.jssc.2021.122687",
+      "citations": 7,
+      "openAccess": false,
+      "themes": []
+    },
+    {
+      "id": "W3199114286",
+      "year": 2021,
+      "title": "Advances in BODIPY photocleavable protecting groups",
+      "authors": [
+        "Praveen Kumar Singh",
+        "Poulomi Majumdar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Coordination Chemistry Reviews",
+      "url": "https://doi.org/10.1016/j.ccr.2021.214193",
+      "citations": 73,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W3197795688",
+      "year": 2021,
+      "title": "The effect of alkylamines on the morphology and optical properties of organic perovskites",
+      "authors": [
+        "Swetha Thokala",
+        "Raju Kumar Gupta",
+        "Ashish Garg",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Solar Energy",
+      "url": "https://doi.org/10.1016/j.solener.2021.08.074",
+      "citations": 14,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W3195668050",
+      "year": 2021,
+      "title": "Hexyl dithiafulvalene (HDT) substituted bipyridine ancillary ligands for panchromatic sensitization",
+      "authors": [
+        "Derangula Venkateswarlu",
+        "T. Swetha",
+        "Venkata Surya Kumar Choutipalli",
+        "V. Subramanian",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Solar Energy",
+      "url": "https://doi.org/10.1016/j.solener.2021.08.029",
+      "citations": 1,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W3174215114",
+      "year": 2021,
+      "title": "Carbazole core derived dyes: New non-fullerene acceptor for all small-molecule organic solar cells with very high open-circuit voltage of 1.12 V",
+      "authors": [
+        "Bommaramoni Yadagiri",
+        "Kamatham Narayanaswamy",
+        "Ganesh Datt Sharma",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Dyes and Pigments",
+      "url": "https://doi.org/10.1016/j.dyepig.2021.109606",
+      "citations": 5,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W3174499917",
+      "year": 2021,
+      "title": "Distyryl 1,2-Bis(2-pyridylmethoxy) benzene substituted near-infrared BODIPY photosensitizers: synthesis and spectroscopic studies",
+      "authors": [
+        "Thumuganti Gayathri",
+        "Poulomi Majumdar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Chemical Sciences",
+      "url": "https://doi.org/10.1007/s12039-021-01934-1",
+      "citations": 8,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W3133002658",
+      "year": 2021,
+      "title": "Structural and optical properties of ionic liquid-based hybrid perovskitoid: A combined experimental and theoretical investigation",
+      "authors": [
+        "Sachin R. Thawarkar",
+        "Sachin R. Rondiya",
+        "Prem Jyoti Singh Rana",
+        "Ramanuj Narayan",
+        "Nelson Yaw Dzade",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Functional Materials Letters",
+      "url": "https://doi.org/10.1142/s1793604721500089",
+      "citations": 3,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W3129360886",
+      "year": 2021,
+      "title": "Blue-red emitting 2,12-disubstituted [5]helicenes for high fluorescence efficiency and sensing application",
+      "authors": [
+        "Bommaramoni Yadagiri",
+        "Prem Jyoti Singh Rana",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Photochemistry and Photobiology A Chemistry",
+      "url": "https://doi.org/10.1016/j.jphotochem.2021.113203",
+      "citations": 7,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W3186804112",
+      "year": 2021,
+      "title": "Pyridyl-functionalized spiro[fluorene–xanthene] as a dopant-free hole-transport material for stable perovskite solar cells",
+      "authors": [
+        "Bommaramoni Yadagiri",
+        "Towhid Hossain Chowdhury",
+        "Yulu He",
+        "Ryuji Kaneko",
+        "Ashraful Islam",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Materials Chemistry Frontiers",
+      "url": "https://doi.org/10.1039/d1qm00435b",
+      "citations": 24,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W3201120182",
+      "year": 2021,
+      "title": "An indacenodithiophene core moiety for organic solar cells",
+      "authors": [
+        "Afzal Siddiqui",
+        "Suman Suman",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Materials Chemistry Frontiers",
+      "url": "https://doi.org/10.1039/d1qm01100f",
+      "citations": 17,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W3194444301",
+      "year": 2021,
+      "title": "Peptide-based novel small molecules and polymers: unexplored optoelectronic materials",
+      "authors": [
+        "Rajamouli Boddula",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Materials Chemistry C",
+      "url": "https://doi.org/10.1039/d1tc03375a",
+      "citations": 16,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W3133735393",
+      "year": 2021,
+      "title": "Panchromatic aza-Bodipy based π-conjugates",
+      "authors": [
+        "Thumuganti Gayathri",
+        "R. Srinivasa Rao",
+        "Vinay Gupta",
+        "Surya Prakash Singh"
+      ],
+      "venue": "New Journal of Chemistry",
+      "url": "https://doi.org/10.1039/d1nj00847a",
+      "citations": 7,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    }
+  ]
+}

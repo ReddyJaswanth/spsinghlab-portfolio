@@ -1,0 +1,26 @@
+{
+  "year": 2007,
+  "papers": [
+    {
+      "id": "W2033629649",
+      "year": 2007,
+      "title": "Microwave-assisted synthesis of metalloporphyrazines",
+      "authors": [
+        "Malapaka Chandrasekharam",
+        "Ch. Srinivasa Rao",
+        "Surya Prakash Singh",
+        "M. Lakshmi Kantam",
+        "Mamidi Ramesh Reddy",
+        "Paidi Yella Reddy",
+        "T. Toru"
+      ],
+      "venue": "Tetrahedron Letters",
+      "url": "https://doi.org/10.1016/j.tetlet.2007.02.007",
+      "citations": 10,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    }
+  ]
+}

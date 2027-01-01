@@ -167,7 +167,7 @@ function initPublications() {
     const url = root.dataset.pubsUrl;
     if (!url || loading) return null;
     loading = true;
-    if (loadBtn) loadBtn.textContent = 'Loading all 255 papers…';
+    if (loadBtn) loadBtn.textContent = 'Loading all papers…';
     try {
       const res = await fetch(url);
       if (res.ok) allData = await res.json();
@@ -178,9 +178,12 @@ function initPublications() {
 
   function matchYear(y, val) {
     if (!val) return true;
-    if (val === '3y') return y >= 2024;
-    if (val === '5y') return y >= 2022;
-    if (val === '10y') return y >= 2017;
+    const c3 = Number(root.dataset.cutoff3y || 0);
+    const c5 = Number(root.dataset.cutoff5y || 0);
+    const c10 = Number(root.dataset.cutoff10y || 0);
+    if (val === '3y') return c3 ? y >= c3 : true;
+    if (val === '5y') return c5 ? y >= c5 : true;
+    if (val === '10y') return c10 ? y >= c10 : true;
     return String(y) === val;
   }
 
@@ -247,13 +250,21 @@ function initLightbox() {
   const figures = [...document.querySelectorAll('.gal figure[data-id]')];
   let idx = -1;
 
-  const wixLarge = id => `https://static.wixstatic.com/media/${id}/v1/fill/w_1400,h_1050,al_c,q_85/${id}`;
+  const resolveLbUrl = id => {
+    const s = String(id || '').trim();
+    if (!s) return '';
+    if (/^[a-z0-9]+_[a-f0-9]+~mv2\.(jpg|jpeg|png|webp|gif)$/i.test(s)) {
+      return `https://static.wixstatic.com/media/${s}/v1/fill/w_1400,h_1050,al_c,q_85/${s}`;
+    }
+    if (s.startsWith('/') || /^https?:\/\//i.test(s)) return s;
+    return `/${s.replace(/^\/+/, '')}`;
+  };
 
   const showAt = nextIdx => {
     if (!figures.length) return;
     idx = (nextIdx + figures.length) % figures.length;
     const f = figures[idx];
-    img.src = wixLarge(f.dataset.id);
+    img.src = resolveLbUrl(f.dataset.id);
     img.alt = f.dataset.c || '';
     cap.textContent = f.dataset.c || '';
     lb.hidden = false;
@@ -303,32 +314,19 @@ function initJoinForm() {
   });
 }
 
-/* 9. Interactive Photophysics Pathway Steps */
+/* 9. Interactive Photophysics Pathway Steps (data-driven from content/home.json) */
 function initPathway() {
   const btns = [...document.querySelectorAll('[data-pathway-step]')];
   const panel = $('[data-pathway-panel]');
-  if (!btns.length || !panel) return;
+  const dataEl = $('#pathway-data');
+  if (!btns.length || !panel || !dataEl) return;
 
-  const STEPS = [
-    {
-      kicker: 'Step 01 · Synthetic Design',
-      text: 'Direct C–H arylation, metal-free visible-light couplings, and ring-closing macrocyclisations build π-conjugated donors, acceptors, BODIPY cores, and [n]cycloparaphenylene hoops with minimal toxic byproducts.',
-      href: '/research/organic-solar-cells/',
-      label: 'Explore D–π–A & acceptor synthesis →'
-    },
-    {
-      kicker: 'Step 02 · Spectroscopy & Computation',
-      text: 'Steady-state/time-resolved photophysics, cyclic voltammetry, and DFT/TD-DFT calculations map HOMO–LUMO gaps, intramolecular charge transfer, and Lewis-basic defect passivation.',
-      href: '/research/perovskite-hole-transport/',
-      label: 'Explore HOMO–LUMO & passivation control →'
-    },
-    {
-      kicker: 'Step 03 · Functional Impact',
-      text: 'Validated materials power 34% indoor DSSCs, ~25% stable perovskite solar cells, visible-light C–N/C–H catalysis, and TCI-licensed mitochondrial BODIPY probes.',
-      href: '/research/dyes-and-sensors/',
-      label: 'Explore probes, devices & catalysis →'
-    }
-  ];
+  let steps = [];
+  try {
+    steps = JSON.parse(dataEl.textContent || '[]');
+  } catch {
+    return;
+  }
 
   const kickerEl = panel.querySelector('[data-pathway-kicker]');
   const textEl = panel.querySelector('[data-pathway-text]');
@@ -337,18 +335,18 @@ function initPathway() {
   btns.forEach(btn => {
     btn.addEventListener('click', () => {
       const idx = Number(btn.dataset.pathwayStep);
-      const item = STEPS[idx];
+      const item = steps[idx];
       if (!item) return;
       btns.forEach(b => {
         const active = b === btn;
         b.classList.toggle('is-active', active);
         b.setAttribute('aria-selected', String(active));
       });
-      if (kickerEl) kickerEl.textContent = item.kicker;
-      if (textEl) textEl.textContent = item.text;
+      if (kickerEl) kickerEl.textContent = item.detailKicker;
+      if (textEl) textEl.textContent = item.detailText;
       if (linkEl) {
-        linkEl.href = item.href;
-        linkEl.textContent = item.label;
+        linkEl.href = item.linkHref;
+        linkEl.textContent = item.linkLabel;
       }
     });
   });
@@ -388,6 +386,112 @@ function initPubChart() {
   });
 }
 
+/* 11. Modern Group Banner Carousel */
+function initCarousels() {
+  const carousels = [...document.querySelectorAll('[data-carousel]')];
+  if (!carousels.length) return;
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const INTERVAL = 5000;
+
+  carousels.forEach(root => {
+    const track = root.querySelector('[data-gc-track]');
+    const slides = [...root.querySelectorAll('.gc-slide')];
+    const dots = [...root.querySelectorAll('[data-gc-dot]')];
+    const prevBtn = root.querySelector('[data-gc-prev]');
+    const nextBtn = root.querySelector('[data-gc-next]');
+    const capEl = root.querySelector('[data-gc-cap]');
+    const countEl = root.querySelector('[data-gc-count]');
+    const barEl = root.querySelector('[data-gc-progress]');
+    const dataEl = root.querySelector('[data-gc-data]');
+    if (!track || slides.length < 2) return;
+
+    let captions = [];
+    try { captions = JSON.parse(dataEl?.textContent || '[]'); } catch {}
+
+    let idx = 0;
+    let timer = null;
+    let paused = false;
+    let dragStartX = null;
+
+    const resetBar = () => {
+      if (!barEl) return;
+      barEl.style.transition = 'none';
+      barEl.style.width = '0%';
+      if (!reduced && !paused && !document.hidden) {
+        void barEl.offsetWidth;
+        barEl.style.transition = `width ${INTERVAL}ms linear`;
+        barEl.style.width = '100%';
+      }
+    };
+
+    const go = next => {
+      idx = (next + slides.length) % slides.length;
+      track.style.transform = `translate3d(-${idx * 100}%, 0, 0)`;
+      slides.forEach((s, i) => s.setAttribute('aria-hidden', String(i !== idx)));
+      dots.forEach((d, i) => {
+        const active = i === idx;
+        d.classList.toggle('is-active', active);
+        d.setAttribute('aria-selected', String(active));
+      });
+      if (capEl && captions[idx]) capEl.textContent = captions[idx];
+      if (countEl) countEl.textContent = `${idx + 1} / ${slides.length}`;
+      startAuto();
+    };
+
+    const stopAuto = () => {
+      clearInterval(timer);
+      timer = null;
+      if (barEl) {
+        barEl.style.transition = 'none';
+        barEl.style.width = '0%';
+      }
+    };
+
+    const startAuto = () => {
+      stopAuto();
+      if (reduced || paused || document.hidden) return;
+      resetBar();
+      timer = setInterval(() => go(idx + 1), INTERVAL);
+    };
+
+    if (prevBtn) prevBtn.addEventListener('click', () => go(idx - 1));
+    if (nextBtn) nextBtn.addEventListener('click', () => go(idx + 1));
+    dots.forEach(d => d.addEventListener('click', () => go(Number(d.dataset.gcDot))));
+
+    root.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx - 1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); go(idx + 1); }
+    });
+
+    root.addEventListener('mouseenter', () => { paused = true; stopAuto(); });
+    root.addEventListener('mouseleave', () => { paused = false; startAuto(); });
+    root.addEventListener('focusin', () => { paused = true; stopAuto(); });
+    root.addEventListener('focusout', () => { paused = false; startAuto(); });
+
+    const viewport = root.querySelector('.gc-viewport');
+    if (viewport) {
+      viewport.addEventListener('pointerdown', e => {
+        if (e.target.closest('button')) return;
+        dragStartX = e.clientX;
+      });
+      viewport.addEventListener('pointerup', e => {
+        if (dragStartX === null) return;
+        const dx = e.clientX - dragStartX;
+        dragStartX = null;
+        if (Math.abs(dx) > 42) go(dx < 0 ? idx + 1 : idx - 1);
+      });
+      viewport.addEventListener('pointercancel', () => { dragStartX = null; });
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) stopAuto();
+      else startAuto();
+    });
+
+    startAuto();
+  });
+}
+
 initTheme();
 initNav();
 initImgFallback();
@@ -398,3 +502,4 @@ initLightbox();
 initJoinForm();
 initPathway();
 initPubChart();
+initCarousels();

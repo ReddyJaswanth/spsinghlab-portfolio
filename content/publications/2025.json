@@ -1,0 +1,298 @@
+{
+  "year": 2025,
+  "papers": [
+    {
+      "id": "W4415456946",
+      "year": 2025,
+      "title": "Conformationally Locked Medium Bandgap Non-Fused Electron Acceptors via Direct C–H Arylation for Efficient Organic Solar Cells Using Non-Halogenated Solvent",
+      "authors": [
+        "Nizamuddin Shaik",
+        "Akshay U. Walke",
+        "Hemalatha Maricherla",
+        "Nousheen Syed",
+        "Bommaramoni Yadagiri",
+        "Stéphane Méry",
+        "Surya Prakash Singh",
+        "Mahesh Kumar Ravva",
+        "Ganesh Datt Sharma",
+        "Kamatham Narayanaswamy"
+      ],
+      "venue": "ACS Applied Energy Materials",
+      "url": "https://doi.org/10.1021/acsaem.5c02826",
+      "citations": 3,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W4413904114",
+      "year": 2025,
+      "title": "A comparative study of aggregation-induced emission in ethynyl-bridged and non-bridged AIEgens derived from tetraphenylethene and naphthalimide",
+      "authors": [
+        "Kirandeep Kaur",
+        "Tumpa Gorai",
+        "Balasubramanian Sridhar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Dyes and Pigments",
+      "url": "https://doi.org/10.1016/j.dyepig.2025.113208",
+      "citations": 3,
+      "openAccess": true,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4413715942",
+      "year": 2025,
+      "title": "Mn-Doped CsPbCl 3 Nanocrystals with Mucic Acid Surface Passivation for Enhanced Performance in Photoresponsive Devices",
+      "authors": [
+        "Aditi Banjare",
+        "Dinabandhu Patra",
+        "Kamatham Narayanaswamy",
+        "Mahesh Kumar Ravva",
+        "Surya Prakash Singh",
+        "Ajaya Kumar Singh"
+      ],
+      "venue": "ACS Applied Nano Materials",
+      "url": "https://doi.org/10.1021/acsanm.5c02803",
+      "citations": 3,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4413268515",
+      "year": 2025,
+      "title": "Phenoxazine and naphthalene tethered dual-dye azadipyrromethenes: Synthesis and photophysical study",
+      "authors": [
+        "Silve Dasgupta",
+        "Anjaiah Boligorla",
+        "R. Srinivasa Rao",
+        "Surya Prakash Singh",
+        "Raghu K. Chitta",
+        "Lingamallu Giribabu"
+      ],
+      "venue": "Journal of Photochemistry and Photobiology A Chemistry",
+      "url": "https://doi.org/10.1016/j.jphotochem.2025.116653",
+      "citations": 1,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4411533776",
+      "year": 2025,
+      "title": "Fe2+- and Mn2+-Codoped CsPbCl3 Perovskite Nanocrystals for Enhancing Stability and Photophysical Performances",
+      "authors": [
+        "Aditi Banjare",
+        "Dinabandhu Patra",
+        "Kamatham Narayanaswamy",
+        "Mahesh Kumar Ravva",
+        "Rama Shankar Singh",
+        "Surya Prakash Singh",
+        "Ajaya Kumar Singh"
+      ],
+      "venue": "ACS Applied Nano Materials",
+      "url": "https://doi.org/10.1021/acsanm.5c02000",
+      "citations": 3,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4409158378",
+      "year": 2025,
+      "title": "Synergistic Integration of Dye Molecule and Semiconducting Polymer for Near Infrared Organic Phototransistors",
+      "authors": [
+        "Subhajit Jana",
+        "Shubham Sharma",
+        "Radhe Shyam",
+        "Surya Prakash Singh",
+        "Shyam Sudhir Pandey",
+        "Yimin A. Wu",
+        "Rajiv Prakash"
+      ],
+      "venue": "Advanced Optical Materials",
+      "url": "https://doi.org/10.1002/adom.202402695",
+      "citations": 4,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing",
+        "Inks, dots & electronics"
+      ]
+    },
+    {
+      "id": "W4408804067",
+      "year": 2025,
+      "title": "Magnetically induced heating efficiency of viscoelastic Ni substituted MnFe2O4 magnetic nanofluids for hyperthermia application",
+      "authors": [
+        "Mohd Aamir Khan",
+        "G.A. Basheed",
+        "Kuldeep",
+        "Megha Singh",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
+      "url": "https://doi.org/10.1016/j.colsurfa.2025.136747",
+      "citations": 6,
+      "openAccess": false,
+      "themes": []
+    },
+    {
+      "id": "W4412913573",
+      "year": 2025,
+      "title": "Molecular tuning and strategic functionalization of dopant-free hole transport materials for enhanced stability and efficiency in perovskite solar cells",
+      "authors": [
+        "Nagaraj Sabarinathan",
+        "Birsen Sahin",
+        "Muhittin Ünal",
+        "Deepak Kumar",
+        "Kirankumar J. Chaudhary",
+        "Zeynep Mavili",
+        "Faranak Sadegh",
+        "Murat Ebiç",
+        "Pankaj Yadav",
+        "Muhammad Ans",
+        "Daniel Prochowicz",
+        "Emre Güzel",
+        "Mücahit Yılmaz",
+        "Seçkin Akın",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Materials Chemistry A",
+      "url": "https://doi.org/10.1039/d5ta04837k",
+      "citations": 20,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4408296390",
+      "year": 2025,
+      "title": "A review on the development of covalently connected donor–acceptor molecular materials for single-component organic solar cells",
+      "authors": [
+        "Shaik Nizamuddin",
+        "Syed Nousheen",
+        "Muthulakshmi Navadharsana",
+        "Bommaramoni Yadagiri",
+        "Kamatham Narayanaswamy",
+        "Surya Prakash Singh",
+        "Ganesh Datt Sharma"
+      ],
+      "venue": "Journal of Materials Chemistry A",
+      "url": "https://doi.org/10.1039/d5ta00443h",
+      "citations": 16,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4409405743",
+      "year": 2025,
+      "title": "Efficient and durable perovskite photovoltaics using dibenzothiophene arylamine derivatives for indoor energy harvesting",
+      "authors": [
+        "Lal Chand",
+        "Prasun Kumar",
+        "Rahul Tiwari",
+        "Babar Suraj Shivaji",
+        "Milon Kundar",
+        "Suman Kalyan Pal",
+        "Vibha Saxena",
+        "Ranbir Singh",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Sustainable Energy & Fuels",
+      "url": "https://doi.org/10.1039/d5se00293a",
+      "citations": 10,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4408569384",
+      "year": 2025,
+      "title": "Harnessing light without photocatalysts: advances in photocatalyst-free C–N bond formation",
+      "authors": [
+        "Venkatesh Murugesh",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Chemical Communications",
+      "url": "https://doi.org/10.1039/d5cc00420a",
+      "citations": 8,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W4409923692",
+      "year": 2025,
+      "title": "Recombination vs. dye packing: role of structural tailoring of triphenylamine-based D–π–A dyes for outdoor/indoor photovoltaics with dual-species copper electrolytes",
+      "authors": [
+        "Derangula Venkateswarlu",
+        "Andrew Simon George",
+        "Lal Chand",
+        "Loganathan Kanishga",
+        "Suraj Soman",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Sustainable Energy & Fuels",
+      "url": "https://doi.org/10.1039/d5se00325c",
+      "citations": 4,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4407420463",
+      "year": 2025,
+      "title": "An unsymmetrical bifluorenylidene–fluorene based hole-transporting material for perovskite solar cells",
+      "authors": [
+        "Vinay Kumar",
+        "Jianlin Chen",
+        "Praveen Kumar Singh",
+        "Bommaramoni Yadagiri",
+        "D. Kumar",
+        "Xuepeng Liu",
+        "Songyuan Dai",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Sustainable Energy & Fuels",
+      "url": "https://doi.org/10.1039/d5se00078e",
+      "citations": 1,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4409111320",
+      "year": 2025,
+      "title": "Visible light-promoted cascade synthesis of pyrazolidinones via N -aryl glycine and azomethine imines",
+      "authors": [
+        "Ganesh Udari",
+        "A. Jansi Rani",
+        "Balasubramanian Sridhar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Organic & Biomolecular Chemistry",
+      "url": "https://doi.org/10.1039/d5ob00497g",
+      "citations": 1,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    }
+  ]
+}

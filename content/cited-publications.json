@@ -1,0 +1,91 @@
+{
+  "papers": [
+    {
+      "year": 2011,
+      "title": "Colloidal quantum dot solar cells",
+      "authors": [
+        "Saim Emin",
+        "Surya Prakash Singh",
+        "Liyuan Han",
+        "Norifusa Satoh",
+        "Ashraful Islam"
+      ],
+      "venue": "Solar Energy",
+      "url": "https://doi.org/10.1016/j.solener.2011.02.005",
+      "citations": 376,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Inks, dots & electronics"
+      ]
+    },
+    {
+      "year": 2015,
+      "title": "Conductive silver inks and their applications in printed and flexible electronics",
+      "authors": [
+        "Venkata Krishna Rao R",
+        "Venkata Abhinav K",
+        "P. S. Karthik",
+        "Surya Prakash Singh"
+      ],
+      "venue": "RSC Advances",
+      "url": "https://doi.org/10.1039/c5ra12013f",
+      "citations": 279,
+      "openAccess": false,
+      "themes": [
+        "Inks, dots & electronics"
+      ]
+    },
+    {
+      "year": 2015,
+      "title": "Copper conductive inks: synthesis and utilization in flexible electronics",
+      "authors": [
+        "Venkata Abhinav K",
+        "Venkata Krishna Rao R",
+        "P. S. Karthik",
+        "Surya Prakash Singh"
+      ],
+      "venue": "RSC Advances",
+      "url": "https://doi.org/10.1039/c5ra08205f",
+      "citations": 243,
+      "openAccess": false,
+      "themes": [
+        "Inks, dots & electronics"
+      ]
+    },
+    {
+      "year": 2014,
+      "title": "Evolution of BODIPY Dyes as Potential Sensitizers for Dye-Sensitized Solar Cells",
+      "authors": [
+        "Surya Prakash Singh",
+        "Thumuganti Gayathri"
+      ],
+      "venue": "European Journal of Organic Chemistry",
+      "url": "https://doi.org/10.1002/ejoc.201400093",
+      "citations": 218,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "year": 2014,
+      "title": "Synthesis of Carbon Dots from Kitchen Waste: Conversion of Waste to Value Added Product",
+      "authors": [
+        "A. L. Himaja",
+        "P. S. Karthik",
+        "Bojja Sreedhar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Fluorescence",
+      "url": "https://doi.org/10.1007/s10895-014-1465-1",
+      "citations": 166,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis",
+        "Inks, dots & electronics"
+      ]
+    }
+  ]
+}

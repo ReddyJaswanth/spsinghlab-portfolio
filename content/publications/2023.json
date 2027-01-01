@@ -1,0 +1,245 @@
+{
+  "year": 2023,
+  "papers": [
+    {
+      "id": "W4390197735",
+      "year": 2023,
+      "title": "Visible‐Light Mediated Tandem Oxidation–Organocatalyzed Aromatic C−S Bond Functionalization: Synthesis of 2‐(Benzo[b]thiophen‐2‐yl)benzenesulfonamide Derivatives",
+      "authors": [
+        "Derangula Venkateswarlu",
+        "Venkatesh Murugesh",
+        "Balasubramanian Sridhar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "European Journal of Organic Chemistry",
+      "url": "https://doi.org/10.1002/ejoc.202301187",
+      "citations": 2,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W4389502220",
+      "year": 2023,
+      "title": "Research progress and challenges in extending the infra-red absorption of perovskite tandem solar cells",
+      "authors": [
+        "Prasun Kumar",
+        "Swetha Thokala",
+        "Surya Prakash Singh",
+        "Ranbir Singh",
+        "Ranbir Singh"
+      ],
+      "venue": "Nano Energy",
+      "url": "https://doi.org/10.1016/j.nanoen.2023.109175",
+      "citations": 46,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4388221137",
+      "year": 2023,
+      "title": "Harnessing Visible Light for the Synthesis of N‐Aryl Oxazolidines: Organocatalyzed Tandem Decarboxylation‐Cyclization",
+      "authors": [
+        "Ganesh Udari",
+        "Venkatesh Murugesh",
+        "Nagaraj Sabarinathan",
+        "Balasubramanian Sridhar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Advanced Synthesis & Catalysis",
+      "url": "https://doi.org/10.1002/adsc.202300889",
+      "citations": 12,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W4386897383",
+      "year": 2023,
+      "title": "Surface Ligand Engineering of Mn2+-Doped CsPbCl3 Perovskite Nanocrystals with Ascorbic Acid",
+      "authors": [
+        "Dinabandhu Patra",
+        "Ayesha Hashmi",
+        "Surya Prakash Singh"
+      ],
+      "venue": "The Journal of Physical Chemistry C",
+      "url": "https://doi.org/10.1021/acs.jpcc.3c05192",
+      "citations": 4,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4385897557",
+      "year": 2023,
+      "title": "BODIPY-Based Mitochondrial Targeted NIR-Responsive CO-Releasing Platform for the On-Demand Release of CO to Treat Cancer",
+      "authors": [
+        "Praveen Kumar Singh",
+        "Rakesh Mengji",
+        "Sanjeev Kumar",
+        "Ajay Kumar Singh",
+        "Avijit Jana",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Applied Bio Materials",
+      "url": "https://doi.org/10.1021/acsabm.3c00440",
+      "citations": 9,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4376118233",
+      "year": 2023,
+      "title": "2,2′-Bipyridine-4,4′-dicarboxylic Acid-Mediated Surface Engineering of Mn-Doped CsPbCl3 Perovskite Nanocrystals",
+      "authors": [
+        "Dinabandhu Patra",
+        "Surya Prakash Singh"
+      ],
+      "venue": "The Journal of Physical Chemistry C",
+      "url": "https://doi.org/10.1021/acs.jpcc.3c01778",
+      "citations": 9,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4366264522",
+      "year": 2023,
+      "title": "Charge Transfer in Amine-Free CsPbBr3 Perovskite Nanocrystals and Organic Hole-Acceptor Hybrid Structures",
+      "authors": [
+        "Swetha Thokala",
+        "Derangula Venkateswarlu",
+        "Manoj Palabathuni",
+        "Syed Akhil",
+        "Nimai Mishra",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Applied Nano Materials",
+      "url": "https://doi.org/10.1021/acsanm.3c00466",
+      "citations": 3,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4321169272",
+      "year": 2023,
+      "title": "Fullerene C70 as Photoredox Catalyst for the Synthesis of Pyrrolo[2,1‐a]isoquinolines by 1,3‐Dipolar Cycloaddition‐Aromatization Sequence",
+      "authors": [
+        "Priksha Rana",
+        "Ganesh Udari",
+        "Balasubramanian Sridhar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Chemistry - A European Journal",
+      "url": "https://doi.org/10.1002/chem.202203354",
+      "citations": 9,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W4378677710",
+      "year": 2023,
+      "title": "Design potential and future prospects of lead-free halide perovskites in photovoltaic devices",
+      "authors": [
+        "Mohammad Adil Afroz",
+        "Anupriya Singh",
+        "Ritesh Kant Gupta",
+        "Rabindranath Garai",
+        "Naveen Kumar Tailor",
+        "Yukta Yukta",
+        "Shivani Choudhary",
+        "Bhavna Sharma",
+        "Prerna Mahajan",
+        "Bhavya Padha",
+        "Sonali Verma",
+        "Sandeep Kumar Arya",
+        "Vinay Gupta",
+        "Seçkin Akın",
+        "Daniel Prochowicz",
+        "Mohammad Mahdi Tavakoli",
+        "Surya Prakash Singh",
+        "Parameswar Krishnan Iyer",
+        "Pankaj Yadav",
+        "Hanlin Hu",
+        "Goutam De",
+        "Soumitra Satapathi"
+      ],
+      "venue": "Journal of Materials Chemistry A",
+      "url": "https://doi.org/10.1039/d2ta07687j",
+      "citations": 63,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4360592082",
+      "year": 2023,
+      "title": "Surface engineering of CsPbBr 3 perovskite nanocrystals: hole transfer dynamics and enhanced photocurrent response using a novel organic molecule",
+      "authors": [
+        "Derangula Venkateswarlu",
+        "T. Swetha",
+        "Syed Akhil",
+        "Manoj Palabathuni",
+        "Nimai Mishra",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Materials Advances",
+      "url": "https://doi.org/10.1039/d3ma00035d",
+      "citations": 17,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4378230730",
+      "year": 2023,
+      "title": "D–π–A organic dyes derived from the indacenodithiophene core moiety for efficient dye-sensitized solar cells",
+      "authors": [
+        "Afzal Siddiqui",
+        "Nanaji Islavath",
+        "T. Swetha",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Energy Advances",
+      "url": "https://doi.org/10.1039/d3ya00060e",
+      "citations": 17,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4378697593",
+      "year": 2023,
+      "title": "Rational design of spiro[fluorene-9,9′-xanthene] based molecule for aggregation induced emission (AIE) and mechanochromism (MC): synthesis and theoretical investigation",
+      "authors": [
+        "Babar Suraj Shivaji",
+        "Lal Chand",
+        "Jaipal Devesing Girase",
+        "Surya Prakash Singh"
+      ],
+      "venue": "New Journal of Chemistry",
+      "url": "https://doi.org/10.1039/d3nj01821k",
+      "citations": 9,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "groupPhoto": {
+    "image": "/images/people/Group/grp_img1.jpeg",
+    "caption": "Members of the Polymers & Functional Materials Lab at CSIR–IICT"
+  },
+  "groupPhotos": [
+    {
+      "image": "/images/people/Group/grp_img1.jpeg",
+      "caption": "Lab group gathered outside Dr. Singh's office at CSIR–IICT",
+      "objectPosition": "50% 48%"
+    },
+    {
+      "image": "/images/people/Group/grp_img2.jpeg",
+      "caption": "Traditional celebration inside the chemistry laboratory",
+      "objectPosition": "50% 50%"
+    },
+    {
+      "image": "/images/people/Group/grp_img3.jpeg",
+      "caption": "Group lunch outing with Dr. Surya Prakash Singh",
+      "objectPosition": "50% 45%"
+    }
+  ],
+  "descriptions": {
+    "faculty": "Postdoctoral fellows and senior research associates who lead projects within the group and are supported by national fellowships and funded programmes.",
+    "phd": "Doctoral researchers registered with the Academy of Scientific and Innovative Research (AcSIR) at CSIR–IICT, supported by CSIR, UGC, DST-INSPIRE and project fellowships.",
+    "staff": "Project associates working on sponsored research programmes in photovoltaics, photocatalysis and functional dyes.",
+    "alumni": "Graduates of the group now hold faculty positions, postdoctoral appointments abroad and research roles in the pharmaceutical industry."
+  },
+  "faculty": [
+    {
+      "name": "Dr. Tumpa Gorai",
+      "role": "DST-INSPIRE Faculty",
+      "photo": "a22d67_bed57e7f7c5d4dac9f5bb32303459bbe~mv2.webp"
+    },
+    {
+      "name": "Dr. Nirmala Niharika Bhuyan",
+      "role": "National Postdoctoral Fellow (NPDF)",
+      "photo": "7aac19_0ac081991a80482ab8ba528e988e1e76~mv2.jpg"
+    },
+    {
+      "name": "Dr. Aayoosh Singh",
+      "role": "Senior Project Associate",
+      "photo": "7aac19_4b22419bee4d4d2784016122d1edec0a~mv2.jpeg"
+    },
+    {
+      "name": "Dr. Parnapalli Muni Mounika",
+      "role": "Senior Project Associate",
+      "photo": "7aac19_5a792a501c374082b375616817f17bfc~mv2.jpeg"
+    },
+    {
+      "name": "Dr. Shivani Tripathi",
+      "role": "Senior Project Associate",
+      "photo": "7aac19_320ecd11a3cd4f408e60e487bbb5e0a1~mv2.jpeg"
+    },
+    {
+      "name": "Dr. D. Venkateswarlu",
+      "role": "Senior Project Associate",
+      "photo": "a22d67_450116285cf948c0a2cbce9bfa4d0e28~mv2.webp"
+    },
+    {
+      "name": "Dr. Kodali Phani Kumar",
+      "role": "Senior Project Associate",
+      "photo": "7aac19_28546bbf3ab04b1c8b2c716838ad7384~mv2.jpg"
+    }
+  ],
+  "phd": [
+    {
+      "name": "Megha Singh",
+      "role": "CSIR-SRF",
+      "photo": "7aac19_83960ef9d9eb4730ac11cb1941896bec~mv2.jpg"
+    },
+    {
+      "name": "N. Sabarinathan",
+      "role": "PhD scholar (PA-I)",
+      "photo": "7aac19_7230d52ce62b496c9fc202f0c0dc7d7a~mv2.jpg"
+    },
+    {
+      "name": "Abinash Dalai",
+      "role": "PhD scholar (PA-I)",
+      "photo": "7aac19_e9188531ffc8445091ce1a091f1bfdd4~mv2.jpg"
+    },
+    {
+      "name": "Kirandeep Kaur",
+      "role": "PhD scholar (PA-I)",
+      "photo": "7aac19_c89379e0a61b4c66b6794f56493ba50d~mv2.jpg"
+    }
+  ],
+  "staff": [
+    {
+      "name": "Raghav Pandey",
+      "role": "Project Associate-I",
+      "photo": "/images/people/ProjectAssociates/raghav_img.jpeg",
+      "objectPosition": "50% 15%"
+    },
+    {
+      "name": "Bikash Yumnam Singh",
+      "role": "Project Associate-I",
+      "photo": "/images/people/ProjectAssociates/bikash_img.jpeg",
+      "objectPosition": "50% 0%"
+    },
+    {
+      "name": "Ankit Bhalothia",
+      "role": "Project Associate-I",
+      "photo": "/images/people/ProjectAssociates/ankit_img.jpeg",
+      "objectPosition": "50% 0%"
+    },
+    {
+      "name": "Vignesh Pawar",
+      "role": "Project Associate-II",
+      "photo": "7aac19_917f96a9da314caaa5dc2daf6ba87fe8~mv2.jpg"
+    },
+    {
+      "name": "Joymayai",
+      "role": "Project Associate-I",
+      "photo": "7aac19_e7c8872f0d504f23b6d2fcd9c180bc95~mv2.jpeg"
+    },
+    {
+      "name": "Ume Kulsoom Ch",
+      "role": "Project Associate-I",
+      "photo": "7aac19_0d8cb3cc8bb74f44b859b0599f830770~mv2.jpeg"
+    },
+    {
+      "name": "Sweata Bose",
+      "role": "Project Associate-I",
+      "photo": "7aac19_37da91344da9410a8c9fb33189e3021b~mv2.jpg"
+    },
+    {
+      "name": "Riya Kumari",
+      "role": "Project Associate-I",
+      "photo": "7aac19_26498c1db5344cefb5d735997bfaf1d8~mv2.jpeg"
+    }
+  ],
+  "alumni": [
+    {
+      "name": "Lal Chand Sahu",
+      "role": "PhD Alumnus",
+      "photo": "a22d67_54b136fbb4ad432a8866d1a53f7c20fc~mv2.webp"
+    },
+    {
+      "name": "Deepak Kumar",
+      "role": "PhD Alumnus",
+      "photo": "a22d67_0862eb71a4e74d7cb1eb336ba9be0656~mv2.webp"
+    },
+    {
+      "name": "Dr. Vinay Kumar",
+      "role": "Postdoctoral Fellow, Konkuk University, Seoul, South Korea",
+      "photo": "a22d67_55d03196129a47f496677ba76a6dae14~mv2.webp"
+    },
+    {
+      "name": "Dr. Praveen Kumar",
+      "role": "Postdoctoral Fellow, Kyung Hee University, Seoul, South Korea",
+      "photo": "a22d67_97c6a213568446f5816c60af1ebe5609~mv2.webp"
+    },
+    {
+      "name": "Dr. Ganesh Udari",
+      "role": "Assistant Professor, Arjune Engineering College & Science",
+      "photo": "a22d67_41990671ad174e2b847153c3659f1643~mv2.webp"
+    },
+    {
+      "name": "Dr. Suraj Shivaji Babar",
+      "role": "Scientist, United States Pharmacopeia India, Hyderabad",
+      "photo": "a22d67_18623c610b744e8aaf7f905dd153a1cb~mv2.webp"
+    },
+    {
+      "name": "Dr. Afzal Siddiqui",
+      "role": "PhD Alumnus",
+      "photo": "a22d67_f38d4eb89d8e4abfb0bcf554834415db~mv2.webp"
+    },
+    {
+      "name": "Dr. B. Yadagiri",
+      "role": "Assistant Professor, Silesian University of Technology, Gliwice, Poland",
+      "photo": "a22d67_b79c9a544d6a4104a11da1ab1d1bec13~mv2.webp"
+    },
+    {
+      "name": "Dr. R. Srinivasarao",
+      "role": "Assistant Manager, Shilpa Pharma Life Sciences, Raichur",
+      "photo": "a22d67_182328ace44d4f9bbd167f3f98c74b51~mv2.webp"
+    },
+    {
+      "name": "Dr. Suman",
+      "role": "PhD Alumnus",
+      "photo": "a22d67_779fc1fd79b24167a7f02a512fd1d3c1~mv2.webp"
+    },
+    {
+      "name": "Dr. Sanchari Shome",
+      "role": "Senior Research Scientist, Jubilant Biosys, Greater Noida",
+      "photo": "a22d67_0c8b653e61a84b69a9d383d3ff9b45a2~mv2.webp"
+    },
+    {
+      "name": "Dr. G. Hanumantha Rao",
+      "role": "Postdoctoral Fellow, National Taiwan University, Taipei, Taiwan",
+      "photo": "a22d67_ec29ecadd1f94485b0fc3b2dc4a9194e~mv2.webp"
+    },
+    {
+      "name": "Dr. T. Swetha",
+      "role": "Associate Professor & Director of Evaluations, Aurora Higher Education and Research Academy, Hyderabad",
+      "photo": "a22d67_d6aa7ed52ff8471d80ea56c1154d47ec~mv2.webp"
+    },
+    {
+      "name": "Dr. T. Gayathri",
+      "role": "Degree Lecturer in Chemistry, TGSWR Degree College for Women, Medak",
+      "photo": "a22d67_8a1e5bb4ee7d4db9b8c8f4a562dbbd3e~mv2.webp"
+    },
+    {
+      "name": "Dr. K. Narayanaswamy",
+      "role": "Assistant Professor, SRM University, Andhra Pradesh",
+      "photo": "a22d67_dab169c45854499b9d1280e41fd2e0c3~mv2.webp"
+    },
+    {
+      "name": "Dr. P. Nagarjuna",
+      "role": "Postdoctoral Researcher, National Taiwan University, Taipei, Taiwan",
+      "photo": "a22d67_719c051799444f91b98dbc58f2e64d78~mv2.webp"
+    }
+  ],
+  "alumniBreakdown": [
+    "9 India",
+    "2 South Korea",
+    "2 Taiwan",
+    "1 Poland",
+    "9 in universities",
+    "3 in industry",
+    "2 in research institutes"
+  ]
+}

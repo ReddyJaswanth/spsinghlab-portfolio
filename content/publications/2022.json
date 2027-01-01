@@ -1,0 +1,229 @@
+{
+  "year": 2022,
+  "papers": [
+    {
+      "id": "W4312089991",
+      "year": 2022,
+      "title": "Effect of anchoring groups number on the photovoltaic parameters in dye-sensitized solar cells",
+      "authors": [
+        "Swetha Thokala",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Oxford Open Materials Science",
+      "url": "https://doi.org/10.1093/oxfmat/itac018",
+      "citations": 4,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4313401548",
+      "year": 2022,
+      "title": "Photocatalyst-free visible-light triggered amination of benzo[ c ][1,2,5]thiadiazole: direct C–N bond formation from C(sp 2 )–H bond",
+      "authors": [
+        "Venkatesh Murugesh",
+        "Patlolla Ravinder Reddy",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Chemical Communications",
+      "url": "https://doi.org/10.1039/d2cc05811a",
+      "citations": 12,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W4311750319",
+      "year": 2022,
+      "title": "Molecular engineering of new electron acceptor for highly efficient solution processable organic solar cells using state-of-the-art polymer donor PffBT4T-2OD",
+      "authors": [
+        "Puvvala Nagarjuna",
+        "Vinay Gupta",
+        "Anirban Bagui",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Photochemistry and Photobiology A Chemistry",
+      "url": "https://doi.org/10.1016/j.jphotochem.2022.114492",
+      "citations": 2,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4309329606",
+      "year": 2022,
+      "title": "Squaraine-fullerene conjugate for single component organic solar cells",
+      "authors": [
+        "R. Srinivasa Rao",
+        "G. Hanumantha Rao",
+        "Ganesh Datt Sharma",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Optical Materials",
+      "url": "https://doi.org/10.1016/j.optmat.2022.113230",
+      "citations": 10,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4306880596",
+      "year": 2022,
+      "title": "Phenothiazine functionalized fulleropyrrolidines: synthesis, charge transport and applications to organic solar cells",
+      "authors": [
+        "Deepak Badgurjar",
+        "Naresh Duvva",
+        "Anirban Bagui",
+        "Pooja Pooja",
+        "Sapna Gahlot",
+        "Ravinder Pawar",
+        "Surya Prakash Singh",
+        "Ashish Garg",
+        "Lingamallu Giribabu",
+        "Raghu K. Chitta"
+      ],
+      "venue": "Photochemical & Photobiological Sciences",
+      "url": "https://doi.org/10.1007/s43630-022-00322-z",
+      "citations": 5,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4284882519",
+      "year": 2022,
+      "title": "Evolution of BODIPY/aza-BODIPY dyes for organic photoredox/energy transfer catalysis",
+      "authors": [
+        "Priksha Rana",
+        "Nishi Singh",
+        "Poulomi Majumdar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Coordination Chemistry Reviews",
+      "url": "https://doi.org/10.1016/j.ccr.2022.214698",
+      "citations": 119,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4223583716",
+      "year": 2022,
+      "title": "Efficient Medium Bandgap Electron Acceptor Based on Diketopyrrolopyrrole and Furan for Efficient Ternary Organic Solar Cells",
+      "authors": [
+        "Bommaramoni Yadagiri",
+        "Kamatham Narayanaswamy",
+        "Ganesh Datt Sharma",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Applied Materials & Interfaces",
+      "url": "https://doi.org/10.1021/acsami.2c02272",
+      "citations": 13,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4220998951",
+      "year": 2022,
+      "title": "Aza-dipyrrinato ruthenium sensitizers for enhancement of Light-Harvesting ability of Dye-Sensitized solar cells",
+      "authors": [
+        "Babar Suraj Shivaji",
+        "T. Swetha",
+        "Thumuganti Gayathri",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy",
+      "url": "https://doi.org/10.1016/j.saa.2022.121131",
+      "citations": 6,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4205649367",
+      "year": 2022,
+      "title": "Effects of methoxy group(s) on D-π-A porphyrin based DSSCs: efficiency enhanced by co-sensitization",
+      "authors": [
+        "Koteshwar Devulapally",
+        "Seelam Prasanthkumar",
+        "Surya Prakash Singh",
+        "Towhid Hossain Chowdhury",
+        "Idriss M. Bedja",
+        "Ashraful Islam",
+        "Lingamallu Giribabu"
+      ],
+      "venue": "Materials Chemistry Frontiers",
+      "url": "https://doi.org/10.1039/d1qm01450a",
+      "citations": 50,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4213048104",
+      "year": 2022,
+      "title": "A phenothiazine-fused electroactive bilayer helicene: design, synthesis, ACQ-to-AIE transformation and photophysical properties",
+      "authors": [
+        "Babar Suraj Shivaji",
+        "Rajamouli Boddula",
+        "Akinori Saeki",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Materials Chemistry C",
+      "url": "https://doi.org/10.1039/d1tc06090b",
+      "citations": 13,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4282920423",
+      "year": 2022,
+      "title": "[1]Benzothieno[3,2- b ][1]benzothiophene-based dyes: effect of the ancillary moiety on mechanochromism and aggregation-induced emission",
+      "authors": [
+        "Babar Suraj Shivaji",
+        "Rajamouli Boddula",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Physical Chemistry Chemical Physics",
+      "url": "https://doi.org/10.1039/d2cp01934e",
+      "citations": 13,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4295917906",
+      "year": 2022,
+      "title": "Peptide linked perylene bisimide and diketopyrrolopyrrole: design, synthesis and investigation of mechanofluorochromism",
+      "authors": [
+        "Derangula Venkateswarlu",
+        "T. Swetha",
+        "Rajamouli Boddula",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Materials Advances",
+      "url": "https://doi.org/10.1039/d2ma00829g",
+      "citations": 10,
+      "openAccess": true,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    }
+  ]
+}

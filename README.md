@@ -2,22 +2,21 @@
 
 Official research group portfolio for **Dr. Surya Prakash Singh, FRSC** at the Department of Polymers & Functional Materials, **CSIR–Indian Institute of Chemical Technology (CSIR–IICT), Hyderabad**.
 
-Built as a zero-dependency static multi-page site (`18` pre-rendered routes) engineered for **100/100 Lighthouse** performance, SEO, accessibility, and best practices, paired with a **Photonics & OLED Lab** dark-first visual system and an interactive **3D molecular & π-orbital engine**.
+Built as a **zero-dependency, JSON-driven static site generator** (`18` pre-rendered routes + `/sp-singh/` redirect) with a built-in **Sveltia CMS visual editor (`/admin/`)** so non-technical lab members can maintain all data and images easily.
+
+> Looking to update content, photos, team members, or publications? See **[CLIENT_GUIDE.md](CLIENT_GUIDE.md)**.
 
 ---
 
 ## Features
 
-- **Zero-Dependency Static Site Generator (`scripts/build.mjs`)**: Pre-renders all routes (`/`, `/research/`, 5 research theme pages, `/pi/`, `/publications/`, `/people/`, `/news/`, 5 news story pages, `/gallery/`, `/join/`, and `/sp-singh/` redirect) into `dist/` with inline critical CSS, minified assets, and source maps.
-- **Custom 3D Molecular Engine (`src/js/mol3d.mjs`)**: Lightweight (`~6.3 KB` gzipped) interactive 3D Canvas renderer featuring trackball drag rotation, scroll zoom, π-orbital glow toggle, spin/reset controls, and atom role tooltips across 5 signature lab molecules:
-  - **BODIPY Fluorophore** (`C₁₅H₁₁BF₂N₂`)
-  - **D–π–A Arylamine Sensitizer** (`C₂₆H₁₈N₂O₂S`)
-  - **DBC–Pyrene Hole-Transport Core** (`C₄₂H₂₄`)
-  - **[8]Cycloparaphenylene Nanohoop** (`C₄₈H₃₂`)
-  - **CsPbBr₃ Perovskite Unit Cell** (`CsPbBr₃`)
-- **Complete Publications Explorer (255 Papers)**: Pre-renders the 25 most recent papers for fast initial load and lazily fetches `dist/assets/pubs.<hash>.json` on demand for instant search (title, journal, co-author), theme/year/time-period filtering, `Most cited` sorting, an interactive 2005–2026 SVG bar chart, and one-click **BibTeX** export.
-- **Technical SEO & Security**: Per-route `<meta name="description">`, canonical URLs, Open Graph/Twitter Cards, Schema.org JSON-LD (`WebSite`, `ResearchOrganization`, `Person`, `BreadcrumbList`, `CollectionPage`), `sitemap.xml`, `robots.txt`, and production headers in `vercel.json` and `dist/_headers`.
-- **Dual Theme & Accessibility**: Zero-FOUC Dark ("Photonics & OLED Lab") and Light ("Editorial Lab Notebook") themes, keyboard-accessible gallery lightbox (`←` / `→` / `Esc`), and full `prefers-reduced-motion` support.
+- **100% Data-Driven (`content/*.json` + `public/images/`)**: Zero hardcoded counts, copy, or image IDs in templates or client JS. Publication totals, topic charts, team/alumni counts, patent counts, year cutoffs, copyright year, routes, and SEO metadata are computed automatically at build time.
+- **Visual Content Manager (`admin/`)**: Lightweight Sveltia CMS (Decap-compatible) served at `/admin/` for form-based editing and image uploads with zero monthly cost.
+- **Content Validator (`src/lib/validate.mjs`)**: Runs automatically before every build (`npm run validate`) and reports plain-English errors for missing fields, invalid URLs, duplicate slugs, or missing local images.
+- **Custom 3D Molecular Engine (`src/js/mol3d.mjs`)**: Interactive 3D Canvas renderer driven by `content/molecules.json` (trackball orbit, scroll zoom, π-orbital glow, spin/reset controls, atom tooltips, light/dark theme sync).
+- **Publications Explorer**: Pre-renders the 25 newest papers and lazily loads `dist/assets/pubs.<hash>.json` (compiled from `content/publications/<year>.json`) for instant search, theme/year/period filtering, citation sorting, interactive SVG bar chart, and BibTeX copy.
+- **Multi-Structure Animated Backgrounds (`src/templates/backgrounds.mjs`)**: Route-specific, GPU-composited chemistry SVGs across Home and every sub-route with full `prefers-reduced-motion` support.
+- **Technical SEO & Security**: Per-route descriptions, canonicals, OG/Twitter tags, JSON-LD (`WebSite`, `ResearchOrganization`, `Person`, `BreadcrumbList`, `CollectionPage`), `sitemap.xml`, `robots.txt`, and scoped CSP headers in `vercel.json` and `dist/_headers`.
 
 ---
 
@@ -25,68 +24,42 @@ Built as a zero-dependency static multi-page site (`18` pre-rendered routes) eng
 
 ```text
 spsingh-portfolio/
-├── package.json              # Build & preview scripts (Node >= 20, zero runtime deps)
-├── vercel.json               # Vercel build config, clean URLs & security/cache headers
+├── content/                 # All editable site data (pure JSON, named fields)
+│   ├── publications/        # Split by year (2005.json … 2026.json)
+│   └── *.json               # site, home, research, pi, people, news, media, gallery, join, molecules
+├── public/
+│   ├── images/              # Self-hosted image library (pi, people, gallery, covers)
+│   └── favicon.svg
+├── admin/                   # Sveltia CMS visual editor (/admin/)
+├── src/
+│   ├── lib/                 # content loader, media resolver, auto stats, validator, html helpers
+│   ├── templates/           # layout, seo, components, backgrounds, and per-page templates
+│   ├── styles/              # critical.css (inlined) & main.css
+│   └── js/                  # main.mjs & mol3d.mjs
 ├── scripts/
-│   ├── build.mjs             # Static site generator, CSS/JS compactor, sitemap & headers
-│   └── dev.mjs               # Local gzip-enabled static preview server for dist/
-└── src/
-    ├── assets/
-    │   └── favicon.svg       # Custom SPS Labs aromatic/orbital SVG logo mark
-    ├── data/
-    │   ├── lab.mjs           # Group bio, research themes, people, honours, patents, news, collaborators
-    │   ├── molecules.mjs     # 3D atomic coordinates & π-rings for the 5 showcase structures
-    │   └── publications.mjs  # Complete 255 peer-reviewed publication dataset
-    ├── js/
-    │   ├── main.mjs          # Theme toggle, nav drawer, lazy 3D mount, pubs filter, lightbox
-    │   └── mol3d.mjs         # Interactive 3D molecular renderer
-    ├── styles/
-    │   ├── critical.css      # Inlined above-the-fold CSS & theme tokens
-    │   └── main.css          # Full layout, square research cards, animations & responsive rules
-    └── templates/
-        ├── layout.mjs        # Shared HTML5 shell, SVG brand logo, header & 4-column footer
-        ├── pages.mjs         # All page templates
-        └── seo.mjs           # Per-route metadata & JSON-LD structured data
+│   ├── build.mjs            # Validates content, compacts assets, builds dist/
+│   ├── dev.mjs              # Local gzip preview server for dist/
+│   └── download-images.mjs  # Optional helper to pull external images into public/images/
+├── _legacy/                 # Archived v1 hash-routed files (unused by build)
+├── CLIENT_GUIDE.md          # Non-technical maintenance guide
+└── vercel.json              # Vercel build config & security/cache headers
 ```
 
 ---
 
-## Local Development
+## Local Commands
 
 Requires **Node.js 20+**. No `npm install` is needed.
 
-1. **Build the static site** into `dist/`:
-   ```bash
-   npm run build
-   ```
-2. **Start the local preview server**:
-   ```bash
-   npm run preview
-   ```
-   Open **`http://127.0.0.1:4173/`** in your browser. (Set `PORT=xxxx` to use a different port.)
+| Command | Purpose |
+| :--- | :--- |
+| `npm run validate` | Check all `content/*.json` files and local image paths |
+| `npm run build` | Validate content and pre-render the static site into `dist/` |
+| `npm run preview` | Serve `dist/` locally at `http://127.0.0.1:4173/` (includes `/admin/`) |
+| `npm run download-images` | Download external Wix / legacy images into `public/images/` |
 
 ---
 
-## Updating Content
+## Deploying to Vercel
 
-- **Lab details, PI profile, honours, patents, projects, people, news, gallery, collaborators**: Edit [src/data/lab.mjs](src/data/lab.mjs).
-- **Publications**: Edit [src/data/publications.mjs](src/data/publications.mjs).
-- **3D molecular structures**: Edit [src/data/molecules.mjs](src/data/molecules.mjs).
-- **Canonical domain**: Update `SITE.url` in [src/data/lab.mjs](src/data/lab.mjs) before deploying to a new domain, then run `npm run build`.
-
----
-
-## Deploying to Vercel (Free)
-
-`vercel.json` is pre-configured (`buildCommand: "node scripts/build.mjs"`, `outputDirectory: "dist"`):
-
-1. Push this repository to GitHub.
-2. Sign in to [Vercel](https://vercel.com/) and click **Add New → Project**.
-3. Import the repository — Vercel automatically detects `vercel.json`.
-4. Click **Deploy**.
-
-Alternatively, deploy directly from the CLI:
-```bash
-npm i -g vercel
-vercel --prod
-```
+`vercel.json` is pre-configured (`buildCommand: "node scripts/build.mjs"`, `outputDirectory: "dist"`). Push to GitHub and import into Vercel. To enable live GitHub login inside `/admin/`, update `backend.repo` in [admin/config.yml](admin/config.yml) and attach a GitHub OAuth app/authenticator.

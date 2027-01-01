@@ -1,0 +1,362 @@
+{
+  "year": 2013,
+  "papers": [
+    {
+      "id": "W1972423634",
+      "year": 2013,
+      "title": "Carbazole based A-π-D-π-A dyes with double electron acceptor for dye-sensitized solar cell",
+      "authors": [
+        "Kankatala S. V. Gupta",
+        "Suresh Thogiti",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "Malapaka Chandrasekharam"
+      ],
+      "venue": "Organic Electronics",
+      "url": "https://doi.org/10.1016/j.orgel.2013.11.020",
+      "citations": 84,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2050402646",
+      "year": 2013,
+      "title": "Thiocyanate-free cyclometalated ruthenium(ii) sensitizers for DSSC: A combined experimental and theoretical investigation",
+      "authors": [
+        "Ramesh Kumar Chitumalla",
+        "Kankatala S. V. Gupta",
+        "Chandrasekhram Malapaka",
+        "Reza‐Ali Fallahpour",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "K. Bhanuprakash",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Physical Chemistry Chemical Physics",
+      "url": "https://doi.org/10.1039/c3cp53613k",
+      "citations": 54,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2021760636",
+      "year": 2013,
+      "title": "Indole and triisopropyl phenyl as capping units for a diketopyrrolopyrrole (DPP) acceptor central unit: an efficient D–A–D type small molecule for organic solar cells",
+      "authors": [
+        "Ganesh Datt Sharma",
+        "Anil Reddy Marri",
+        "Ganesh Koyyada",
+        "Surya Prakash Singh",
+        "Malapaka Chandrasekharam"
+      ],
+      "venue": "RSC Advances",
+      "url": "https://doi.org/10.1039/c3ra44926b",
+      "citations": 22,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W1998888132",
+      "year": 2013,
+      "title": "2,6-Bis(1-methylbenzimidazol-2-yl)pyridine: A New Ancillary Ligand for Efficient Thiocyanate-Free Ruthenium Sensitizer in Dye-Sensitized Solar Cell Applications",
+      "authors": [
+        "Surya Prakash Singh",
+        "Kankatala S. V. Gupta",
+        "Malapaka Chandrasekharam",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "Shinpei Yoshikawa",
+        "Masa‐aki Haga",
+        "Mohendra Roy",
+        "Ganesh Datt Sharma"
+      ],
+      "venue": "ACS Applied Materials & Interfaces",
+      "url": "https://doi.org/10.1021/am4030627",
+      "citations": 23,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2949142635",
+      "year": 2013,
+      "title": "Heck cross-coupling of vinyl heteroaromatic compounds with aryl and heteroaryl halides using Pd(II) complex under phosphine-free conditions",
+      "authors": [
+        "Manne Annapurna",
+        "Police Vishnuvardhan Reddy",
+        "Surya Prakash Singh",
+        "M. Lakshmi Kantam"
+      ],
+      "venue": "Tetrahedron",
+      "url": "https://doi.org/10.1016/j.tet.2013.10.078",
+      "citations": 10,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2003825786",
+      "year": 2013,
+      "title": "Novel Carbazole-Phenothiazine Dyads for Dye-Sensitized Solar Cells: A Combined Experimental and Theoretical Study",
+      "authors": [
+        "Gabriele Marotta",
+        "Anil Reddy Marri",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "Filippo De Angelis",
+        "Mariachiara Pastore",
+        "Malapaka Chandrasekharam"
+      ],
+      "venue": "ACS Applied Materials & Interfaces",
+      "url": "https://doi.org/10.1021/am402675q",
+      "citations": 116,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2047395762",
+      "year": 2013,
+      "title": "Functionalized phenyl bipyridine ancillary ligand as double recombination inhibitor in ruthenium complex for dye solar cells",
+      "authors": [
+        "Suresh Thogiti",
+        "Ganesh Koyyada",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "Malapaka Chandrasekharam"
+      ],
+      "venue": "Dyes and Pigments",
+      "url": "https://doi.org/10.1016/j.dyepig.2013.07.013",
+      "citations": 14,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2016277738",
+      "year": 2013,
+      "title": "Efficient dye-sensitized solar cells based on cosensitized metal free organic dyes with complementary absorption spectra",
+      "authors": [
+        "G. D. Sharma",
+        "Surya Prakash Singh",
+        "Puvvala Nagarjuna",
+        "John A. Mikroyannidis",
+        "Richard James Ball",
+        "Rajnish Kurchania"
+      ],
+      "venue": "Journal of Renewable and Sustainable Energy",
+      "url": "https://doi.org/10.1063/1.4811797",
+      "citations": 19,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2312325674",
+      "year": 2013,
+      "title": "Co-Catalyzed Cross-Coupling of Alkyl Halides with Tertiary Alkyl Grignard Reagents Using a 1,3-Butadiene Additive",
+      "authors": [
+        "Takanori Iwasaki",
+        "Hiroaki Takagawa",
+        "Surya Prakash Singh",
+        "Hitoshi Kuniyasu",
+        "Nobuaki Kambe"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/ja404285b",
+      "citations": 131,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2313407223",
+      "year": 2013,
+      "title": "Diarylmethanofullerene: Efficient Polymer Solar Cells with Low-Band-Gap Copolymer",
+      "authors": [
+        "Surya Prakash Singh",
+        "Ch. Pavan Kumar",
+        "Puvvala Nagarjuna",
+        "Ganesh Datt Sharma",
+        "Subhayan Biswas",
+        "John A. Mikroyannidis"
+      ],
+      "venue": "The Journal of Physical Chemistry C",
+      "url": "https://doi.org/10.1021/jp400827m",
+      "citations": 19,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2015823850",
+      "year": 2013,
+      "title": "Application of solution processable squaraine dyes as electron donors for organic bulk-heterojunction solar cells",
+      "authors": [
+        "Boddu Ananda Rao",
+        "Kada Yesudas",
+        "G. Siva Kumar",
+        "K. Bhanuprakash",
+        "V. Jayathirtha Rao",
+        "Ganesh Datt Sharma",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Photochemical & Photobiological Sciences",
+      "url": "https://doi.org/10.1039/c3pp50087j",
+      "citations": 24,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2087759536",
+      "year": 2013,
+      "title": "Novel ruthenium sensitizer with multiple butadiene equivalent thienyls as conjugation on ancillary ligand for dye-sensitized solar cells",
+      "authors": [
+        "Suresh Thogiti",
+        "Ganugula Rajkumar",
+        "Surya Prakash Singh",
+        "Paidi Yella Reddy",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "Malapaka Chandrasekharam"
+      ],
+      "venue": "Organic Electronics",
+      "url": "https://doi.org/10.1016/j.orgel.2013.04.048",
+      "citations": 18,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2025338711",
+      "year": 2013,
+      "title": "Co-sensitization of amphiphilic ruthenium (II) sensitizer with a metal free organic dye: Improved photovoltaic performance of dye sensitized solar cells",
+      "authors": [
+        "Surya Prakash Singh",
+        "Malapaka Chandrasekharam",
+        "Kankatala S. V. Gupta",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "Ganesh Datt Sharma"
+      ],
+      "venue": "Organic Electronics",
+      "url": "https://doi.org/10.1016/j.orgel.2012.12.014",
+      "citations": 55,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2022076914",
+      "year": 2013,
+      "title": "Enhancement of power conversion efficiency of dye-sensitized solar cells by co-sensitization of zinc-porphyrin and thiocyanate-free ruthenium(ii)-terpyridine dyes and graphene modified TiO2 photoanode",
+      "authors": [
+        "Ganesh Datt Sharma",
+        "Dimitra Daphnomili",
+        "Kankatala S. V. Gupta",
+        "Thumuganti Gayathri",
+        "Surya Prakash Singh",
+        "Panagiotis A. Angaridis",
+        "Theofanis N. Kitsopoulos",
+        "Dimitrios A. Tasis",
+        "Athanassios Georgios Coutsolelos"
+      ],
+      "venue": "RSC Advances",
+      "url": "https://doi.org/10.1039/c3ra42537a",
+      "citations": 83,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W1970194327",
+      "year": 2013,
+      "title": "Cosensitization of dye sensitized solar cells with a thiocyanate free Ru dye and a metal free dye containing thienylfluorene conjugation",
+      "authors": [
+        "Ganesh Datt Sharma",
+        "Surya Prakash Singh",
+        "Rajnish Kurchania",
+        "Richard James Ball"
+      ],
+      "venue": "RSC Advances",
+      "url": "https://doi.org/10.1039/c3ra23155k",
+      "citations": 73,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W1984124773",
+      "year": 2013,
+      "title": "4,4′-Unsymmetrically substituted-2,2′-bipyridines: novel bidentate ligands on ruthenium(ii) [3 + 2 + 1] mixed ligand complexes for efficient sensitization of nanocrystalline TiO2 in dye solar cells",
+      "authors": [
+        "Malapaka Chandrasekharam",
+        "CH. Pavan Kumar",
+        "Surya Prakash Singh",
+        "V. Anusha",
+        "K. Bhanuprakash",
+        "Ashraful Islam",
+        "Liyuan Han"
+      ],
+      "venue": "RSC Advances",
+      "url": "https://doi.org/10.1039/c3ra44688c",
+      "citations": 10,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2061603298",
+      "year": 2013,
+      "title": "A New Heteroleptic Biquinoline Ruthenium(II) Sensitizer for Near‐IR Sensitization of Nanocrystalline TiO2",
+      "authors": [
+        "Surya Prakash Singh",
+        "Kankatala S. V. Gupta",
+        "Pavuluri Srinivasu",
+        "Ashraful Islam",
+        "Mohammad Rezaul Karim"
+      ],
+      "venue": "Journal of Chemistry",
+      "url": "https://doi.org/10.1155/2013/367617",
+      "citations": 0,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    }
+  ]
+}

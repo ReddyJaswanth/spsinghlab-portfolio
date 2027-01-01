@@ -1,16 +1,7 @@
-import { MOLECULES } from '../data/molecules.mjs';
+import moleculesConfig from '../../content/molecules.json' with { type: 'json' };
 
-const ATOM_STYLE = {
-  C: { color: '#7b89bd', lightColor: '#48527a', r: 0.36, showLabel: false },
-  N: { color: '#3b82f6', lightColor: '#2563eb', r: 0.42, showLabel: true },
-  O: { color: '#fb567c', lightColor: '#e11d48', r: 0.42, showLabel: true },
-  B: { color: '#14f1c9', lightColor: '#008b74', r: 0.48, showLabel: true },
-  F: { color: '#34d399', lightColor: '#059669', r: 0.37, showLabel: true },
-  S: { color: '#fbbf24', lightColor: '#d97706', r: 0.50, showLabel: true },
-  Pb: { color: '#94a3b8', lightColor: '#475569', r: 0.62, showLabel: true },
-  Br: { color: '#f97316', lightColor: '#c2410c', r: 0.48, showLabel: true },
-  Cs: { color: '#c084fc', lightColor: '#7e22ce', r: 0.65, showLabel: true }
-};
+const MOLECULES = moleculesConfig.molecules;
+const ATOM_STYLE = moleculesConfig.atomStyles;
 
 function multiplyMat(a, b) {
   const out = new Float64Array(9);

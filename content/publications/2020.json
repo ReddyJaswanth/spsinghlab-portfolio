@@ -1,0 +1,133 @@
+{
+  "year": 2020,
+  "papers": [
+    {
+      "id": "W3092322344",
+      "year": 2020,
+      "title": "Photoinduced Borylation Reactions: An Overview",
+      "authors": [
+        "Bommaramoni Yadagiri",
+        "Komal Daipule",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Asian Journal of Organic Chemistry",
+      "url": "https://doi.org/10.1002/ajoc.202000480",
+      "citations": 37,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W3082775675",
+      "year": 2020,
+      "title": "Lead‐halides Perovskite Visible Light Photoredox Catalysts for Organic Synthesis",
+      "authors": [
+        "Venkatesh Murugesh",
+        "Surya Prakash Singh"
+      ],
+      "venue": "The Chemical Record",
+      "url": "https://doi.org/10.1002/tcr.202000049",
+      "citations": 16,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W3026076145",
+      "year": 2020,
+      "title": "Near‐Infrared (>1000 nm) Light‐Harvesters: Design, Synthesis and Applications",
+      "authors": [
+        "R. Srinivasa Rao",
+        "Suman Suman",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Chemistry - A European Journal",
+      "url": "https://doi.org/10.1002/chem.202001126",
+      "citations": 48,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W3017084904",
+      "year": 2020,
+      "title": "Lead‐Free, Water‐Stable A3Bi2I9 Perovskites: Crystal Growth and Blue‐Emitting Quantum Dots [A=CH3NH3+, Cs+, and (Rb0.05Cs2.95)+]",
+      "authors": [
+        "Ramavath Babu",
+        "Subhrajyoti Bhandary",
+        "Deepak Chopra",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Chemistry - A European Journal",
+      "url": "https://doi.org/10.1002/chem.202000506",
+      "citations": 24,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Inks, dots & electronics"
+      ]
+    },
+    {
+      "id": "W3012434248",
+      "year": 2020,
+      "title": "Phenothiazine-Based Hole Transport Materials for Perovskite Solar Cells",
+      "authors": [
+        "Swetha Thokala",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Omega",
+      "url": "https://doi.org/10.1021/acsomega.0c00065",
+      "citations": 78,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W3002551280",
+      "year": 2020,
+      "title": "Trifluoromethyl‐Directed Supramolecular Self‐Assembly of Fullerenes: Synthesis, Characterization and Photovoltaic Applications",
+      "authors": [
+        "Sachin R. Thawarkar",
+        "Puvvala Nagarjuna",
+        "Anirban Bagui",
+        "Ramanuj Narayan",
+        "Jayanthy S. Panicker",
+        "Vijayakumar C. Nair",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ChemistrySelect",
+      "url": "https://doi.org/10.1002/slct.201902974",
+      "citations": 4,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W3028251504",
+      "year": 2020,
+      "title": "Application of small molecules based on a dithienogermole core in bulk heterojunction organic solar cells and perovskite solar cells",
+      "authors": [
+        "Bommaramoni Yadagiri",
+        "Kamatham Narayanaswamy",
+        "Towhid Hossain Chowdhury",
+        "Ashraful Islam",
+        "Vinay Gupta",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Materials Chemistry Frontiers",
+      "url": "https://doi.org/10.1039/d0qm00267d",
+      "citations": 11,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    }
+  ]
+}
