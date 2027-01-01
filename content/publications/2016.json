@@ -1,0 +1,348 @@
+{
+  "year": 2016,
+  "papers": [
+    {
+      "id": "W2562343261",
+      "year": 2016,
+      "title": "Heteroleptic Ru( ii ) cyclometalated complexes derived from benzimidazole-phenyl carbene ligands for dye-sensitized solar cells: an experimental and theoretical approach",
+      "authors": [
+        "Tejaswi Jella",
+        "Malladi Srikanth",
+        "Yarasi Soujanya",
+        "Surya Prakash Singh",
+        "Lingamallu Giribabu",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "Idriss M. Bedja",
+        "Ravindra Kumar Gupta"
+      ],
+      "venue": "Materials Chemistry Frontiers",
+      "url": "https://doi.org/10.1039/c6qm00264a",
+      "citations": 15,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2551578928",
+      "year": 2016,
+      "title": "Molecular Engineering of Highly Efficient Small Molecule Nonfullerene Acceptor for Organic Solar Cells",
+      "authors": [
+        "Suman Suman",
+        "Vinay Gupta",
+        "Anirban Bagui",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Advanced Functional Materials",
+      "url": "https://doi.org/10.1002/adfm.201603820",
+      "citations": 68,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2546008484",
+      "year": 2016,
+      "title": "High performance dye anchored counter electrodes with a SPSQ2 sensitizer for dye sensitized solar cell applications",
+      "authors": [
+        "K. Susmitha",
+        "Maddala Gurulakshmi",
+        "M. Naresh Kumar",
+        "Lingamallu Giribabu",
+        "G. Hanumantha Rao",
+        "Surya Prakash Singh",
+        "Simhachalam Narendra Babu",
+        "M. Srinivas",
+        "M. Raghavender"
+      ],
+      "venue": "Materials Chemistry Frontiers",
+      "url": "https://doi.org/10.1039/c6qm00101g",
+      "citations": 7,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2529211131",
+      "year": 2016,
+      "title": "High-Performance Non-Fullerene Acceptor Derived from Diathiafulvalene Wings for Solution-Processed Organic Photovoltaics",
+      "authors": [
+        "Suman Suman",
+        "Anirban Bagui",
+        "Vinay Gupta",
+        "Kamlesh Kumar Maurya",
+        "Surya Prakash Singh"
+      ],
+      "venue": "The Journal of Physical Chemistry C",
+      "url": "https://doi.org/10.1021/acs.jpcc.6b07778",
+      "citations": 23,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2517179264",
+      "year": 2016,
+      "title": "An Organic Dyad Composed of Diathiafulvalene‐Functionalized Diketopyrrolopyrrole–Fullerene for Single‐Component High‐Efficiency Organic Solar Cells",
+      "authors": [
+        "Kamatham Narayanaswamy",
+        "Addanki Venkateswararao",
+        "Puvvala Nagarjuna",
+        "Swati Bishnoi",
+        "Vinay Gupta",
+        "Suresh Chand",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Angewandte Chemie International Edition",
+      "url": "https://doi.org/10.1002/anie.201602969",
+      "citations": 71,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2520312789",
+      "year": 2016,
+      "title": "Stable and charge recombination minimized π-extended thioalkyl substituted tetrathiafulvalene dye-sensitized solar cells",
+      "authors": [
+        "Lingamallu Giribabu",
+        "Naresh Duvva",
+        "Surya Prakash Singh",
+        "Liyuan Han",
+        "Idriss M. Bedja",
+        "Ravindra Kumar Gupta",
+        "Ashraful Islam"
+      ],
+      "venue": "Materials Chemistry Frontiers",
+      "url": "https://doi.org/10.1039/c6qm00070c",
+      "citations": 38,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2502795090",
+      "year": 2016,
+      "title": "Efficient Solution Processable Polymer Solar Cells Using Newly Designed and Synthesized Fullerene Derivatives",
+      "authors": [
+        "Surya Prakash Singh",
+        "Ch. Pavan Kumar",
+        "Puvvala Nagarjuna",
+        "Jaipal Kandhadi",
+        "Lingamallu Giribabu",
+        "Malapaka Chandrasekharam",
+        "Subhayan Biswas",
+        "Ganesh Datt Sharma"
+      ],
+      "venue": "The Journal of Physical Chemistry C",
+      "url": "https://doi.org/10.1021/acs.jpcc.6b03124",
+      "citations": 17,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2492686600",
+      "year": 2016,
+      "title": "Synthesis and Spectroscopic Investigation of Diketopyrrolopyrrole - Spiropyran Dyad for Fluorescent Switch Application",
+      "authors": [
+        "Siva Doddi",
+        "Kamatham Narayanaswamy",
+        "Bheerappagari Ramakrishna",
+        "Surya Prakash Singh",
+        "Prakriti Ranjan Bangal"
+      ],
+      "venue": "Journal of Fluorescence",
+      "url": "https://doi.org/10.1007/s10895-016-1886-0",
+      "citations": 13,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2418091225",
+      "year": 2016,
+      "title": "New Electron Acceptor Derived from Fluorene: Synthesis and Its Photovoltaic Properties",
+      "authors": [
+        "Puvvala Nagarjuna",
+        "Anirban Bagui",
+        "Jianhui Hou",
+        "Surya Prakash Singh"
+      ],
+      "venue": "The Journal of Physical Chemistry C",
+      "url": "https://doi.org/10.1021/acs.jpcc.6b03768",
+      "citations": 20,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2338922151",
+      "year": 2016,
+      "title": "Highly Directional 1D Supramolecular Assembly of New Diketopyrrolopyrrole-Based Gel for Organic Solar Cell Applications",
+      "authors": [
+        "Gautam Sheel Thool",
+        "Kamatham Narayanaswamy",
+        "Addanki Venkateswararao",
+        "Sheerin Naqvi",
+        "Vinay Gupta",
+        "Suresh Chand",
+        "Venkateswaran Vivekananthan",
+        "Rik Rani Koner",
+        "Venkata Krishnan",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Langmuir",
+      "url": "https://doi.org/10.1021/acs.langmuir.6b00846",
+      "citations": 54,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2554908703",
+      "year": 2016,
+      "title": "Study of Donor–Acceptor–π–Acceptor Architecture Sensitizers with Benzothiazole Acceptor for Dye‐Sensitized Solar Cells",
+      "authors": [
+        "Ganesh Koyyada",
+        "Surya Prakash Singh",
+        "K. Bhanuprakash",
+        "Liyuan Han",
+        "Idriss M. Bedja",
+        "Ravindra Kumar Gupta",
+        "Ashraful Islam",
+        "Malapaka Chandrasekharam"
+      ],
+      "venue": "Energy Technology",
+      "url": "https://doi.org/10.1002/ente.201500431",
+      "citations": 13,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2297382852",
+      "year": 2016,
+      "title": "Prospects of Graphene as a Potential Carrier-Transport Material in Third-Generation Solar Cells",
+      "authors": [
+        "Towhid Hossain Chowdhury",
+        "Ashraful Islam",
+        "A. K. Mahmud Hasan",
+        "Mohd Asri Mat Teridi",
+        "M. Arunakumari",
+        "Surya Prakash Singh",
+        "Md. Khorshed Alam",
+        "Idriss M. Bedja",
+        "Mohd Hafidz Ruslan",
+        "Kamaruzzaman Sopian",
+        "Nowshad Amin",
+        "Md. Akhtaruzzaman"
+      ],
+      "venue": "The Chemical Record",
+      "url": "https://doi.org/10.1002/tcr.201500206",
+      "citations": 18,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2225239874",
+      "year": 2016,
+      "title": "Near-infrared unsymmetrical blue and green squaraine sensitizers",
+      "authors": [
+        "G. Hanumantha Rao",
+        "Addanki Venkateswararao",
+        "Lingamallu Giribabu",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Photochemical & Photobiological Sciences",
+      "url": "https://doi.org/10.1039/c5pp00335k",
+      "citations": 20,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2415934537",
+      "year": 2016,
+      "title": "Dithienogermole-based solution-processed molecular solar cells with efficiency over 9%",
+      "authors": [
+        "Vinay Gupta",
+        "Lai Fan Lai",
+        "Ram Datt",
+        "Suresh Chand",
+        "Alan J. Heeger",
+        "Guillermo Carlos Bazan",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Chemical Communications",
+      "url": "https://doi.org/10.1039/c6cc03998g",
+      "citations": 57,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2336846771",
+      "year": 2016,
+      "title": "Near-infrared squaraine co-sensitizer for high-efficiency dye-sensitized solar cells",
+      "authors": [
+        "G. Hanumantha Rao",
+        "Addanki Venkateswararao",
+        "Lingamallu Giribabu",
+        "Liyuan Han",
+        "Idriss M. Bedja",
+        "Ravindra Kumar Gupta",
+        "Ashraful Islam",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Physical Chemistry Chemical Physics",
+      "url": "https://doi.org/10.1039/c6cp01669c",
+      "citations": 42,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2340244707",
+      "year": 2016,
+      "title": "High performance dye-sensitized solar cell from a cocktail solution of a ruthenium dye and metal free organic dye",
+      "authors": [
+        "Ganesh Koyyada",
+        "Sanchari Shome",
+        "Malapaka Chandrasekharam",
+        "Ganesh Datt Sharma",
+        "Surya Prakash Singh"
+      ],
+      "venue": "RSC Advances",
+      "url": "https://doi.org/10.1039/c6ra07893a",
+      "citations": 17,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    }
+  ]
+}

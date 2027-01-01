@@ -1,0 +1,363 @@
+{
+  "year": 2018,
+  "papers": [
+    {
+      "id": "W2904767907",
+      "year": 2018,
+      "title": "An all-small-molecule organic solar cell derived from naphthalimide for solution-processed high-efficiency nonfullerene acceptors",
+      "authors": [
+        "Bommaramoni Yadagiri",
+        "Kamatham Narayanaswamy",
+        "Srikanth Revoju",
+        "Bertil Eliasson",
+        "Ganesh Datt Sharma",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Materials Chemistry C",
+      "url": "https://doi.org/10.1039/c8tc05692g",
+      "citations": 22,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2904601460",
+      "year": 2018,
+      "title": "Reactions in Water – A Greener Approach Using Ruthenium Catalysts",
+      "authors": [
+        "Sanchari Shome",
+        "Surya Prakash Singh"
+      ],
+      "venue": "The Chemical Record",
+      "url": "https://doi.org/10.1002/tcr.201800142",
+      "citations": 5,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2902346355",
+      "year": 2018,
+      "title": "New indolo carbazole-based non-fullerene n-type semiconductors for organic solar cell applications",
+      "authors": [
+        "Suman Suman",
+        "Afzal Siddiqui",
+        "Mukhamed L. Keshtov",
+        "Ganesh Datt Sharma",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Materials Chemistry C",
+      "url": "https://doi.org/10.1039/c8tc05318a",
+      "citations": 38,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2901684431",
+      "year": 2018,
+      "title": "Solvent-Assisted Tuning of the Size and Shape of CsPbBr3 Nanocrystals via Redispersion Process at Ambient Condition",
+      "authors": [
+        "Ramavath Babu",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Langmuir",
+      "url": "https://doi.org/10.1021/acs.langmuir.8b02477",
+      "citations": 18,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2900988202",
+      "year": 2018,
+      "title": "Molecular Engineering and Structure-Related Properties of Squaraine Dyes Based on the Core and Wings Concept",
+      "authors": [
+        "G. Hanumantha Rao",
+        "Prem Jyoti Singh Rana",
+        "Ramesh Kumar Chitumalla",
+        "Joonkyung Jang",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Omega",
+      "url": "https://doi.org/10.1021/acsomega.8b01809",
+      "citations": 4,
+      "openAccess": true,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2897067114",
+      "year": 2018,
+      "title": "Synthesis and Optoelectrical Characterization of Novel Squaraine Dyes Derived from Benzothiophene and Benzofuran",
+      "authors": [
+        "G. Hanumantha Rao",
+        "Manish Pandey",
+        "Kamatham Narayanaswamy",
+        "R. Srinivasa Rao",
+        "Shyam Sudhir Pandey",
+        "Shuzi Hayase",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Omega",
+      "url": "https://doi.org/10.1021/acsomega.8b01240",
+      "citations": 11,
+      "openAccess": true,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2896050731",
+      "year": 2018,
+      "title": "D−π–A−π–D Structured Diketopyrrolopyrrole-Based Electron Donors for Solution-Processed Organic Solar Cells",
+      "authors": [
+        "Bommaramoni Yadagiri",
+        "Kamatham Narayanaswamy",
+        "R. Srinivasa Rao",
+        "Anirban Bagui",
+        "Ram Datt",
+        "Vinay Gupta",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Omega",
+      "url": "https://doi.org/10.1021/acsomega.8b01515",
+      "citations": 36,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2899587796",
+      "year": 2018,
+      "title": "Fullerene derivatives: A review on perovskite solar cells",
+      "authors": [
+        "M. Aruna Kumari",
+        "T. Swetha",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Materials Express",
+      "url": "https://doi.org/10.1166/mex.2018.1449",
+      "citations": 16,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2893105507",
+      "year": 2018,
+      "title": "S2 and mixed aggregate state emission of thiophene-BODIPY",
+      "authors": [
+        "Partha Maity",
+        "Thumuganti Gayathri",
+        "Jayanta Dana",
+        "Surya Prakash Singh",
+        "Hirendra N. Ghosh"
+      ],
+      "venue": "Journal of Photochemistry and Photobiology A Chemistry",
+      "url": "https://doi.org/10.1016/j.jphotochem.2018.09.037",
+      "citations": 8,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2894347864",
+      "year": 2018,
+      "title": "Benzodithiazole‐Based Hole‐Transporting Material for Efficient Perovskite Solar Cells",
+      "authors": [
+        "T. Swetha",
+        "Md. Akhtaruzzaman",
+        "Towhid Hossain Chowdhury",
+        "Nowshad Amin",
+        "Ashraful Islam",
+        "Takeshi Noda",
+        "Hari M. Upadhyaya",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Asian Journal of Organic Chemistry",
+      "url": "https://doi.org/10.1002/ajoc.201800490",
+      "citations": 10,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2886607846",
+      "year": 2018,
+      "title": "Synthesis of Multichromophoric Asymmetrical Squaraine Sensitizer via C–H Arylation for See-through Photovoltaic",
+      "authors": [
+        "G. Hanumantha Rao",
+        "Prem Jyoti Singh Rana",
+        "Ashraful Islam",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Applied Energy Materials",
+      "url": "https://doi.org/10.1021/acsaem.8b00862",
+      "citations": 18,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2883381283",
+      "year": 2018,
+      "title": "Reversible Fluorescence Modulation in a Dyad Comprising Phenothiazine Derivative and Spiropyran",
+      "authors": [
+        "Bheerappagari Ramakrishna",
+        "Kamatham Narayanaswamy",
+        "Surya Prakash Singh",
+        "Prakriti Ranjan Bangal"
+      ],
+      "venue": "Asian Journal of Organic Chemistry",
+      "url": "https://doi.org/10.1002/ajoc.201800338",
+      "citations": 7,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2877981787",
+      "year": 2018,
+      "title": "Ruthenium-bipyridine complex catalyzed C–H alkenylation of arylpyrazole derivatives",
+      "authors": [
+        "Sanchari Shome",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Chemical Sciences",
+      "url": "https://doi.org/10.1007/s12039-018-1478-4",
+      "citations": 1,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2808739558",
+      "year": 2018,
+      "title": "High Affinity Neutral Bodipy Fluorophores for Mitochondrial Tracking",
+      "authors": [
+        "Thumuganti Gayathri",
+        "Santosh Karnewar",
+        "Srigiridhar Kotamraju",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Medicinal Chemistry Letters",
+      "url": "https://doi.org/10.1021/acsmedchemlett.8b00022",
+      "citations": 42,
+      "openAccess": true,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2788551889",
+      "year": 2018,
+      "title": "Recent Advances in Halide-Based Perovskite Crystals and Their Optoelectronic Applications",
+      "authors": [
+        "Ramavath Babu",
+        "Lingamallu Giribabu",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Crystal Growth & Design",
+      "url": "https://doi.org/10.1021/acs.cgd.7b01767",
+      "citations": 115,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2786897058",
+      "year": 2018,
+      "title": "Study on Liposomal Encapsulation of New Bodipy Sensitizers for Photodynamic Therapy",
+      "authors": [
+        "Thumuganti Gayathri",
+        "A. Vijayalakshmi",
+        "Sreejith Mangalath",
+        "Joshy Joseph",
+        "Nalam Madhusudhana Rao",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Medicinal Chemistry Letters",
+      "url": "https://doi.org/10.1021/acsmedchemlett.7b00490",
+      "citations": 26,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2789261687",
+      "year": 2018,
+      "title": "A fluorene-core-based electron acceptor for fullerene-free BHJ organic solar cells—towards power conversion efficiencies over 10%",
+      "authors": [
+        "Suman Suman",
+        "Anirban Bagui",
+        "Ashish Garg",
+        "Barkha Tyagi",
+        "Vinay Gupta",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Chemical Communications",
+      "url": "https://doi.org/10.1039/c7cc08440d",
+      "citations": 26,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2895050157",
+      "year": 2018,
+      "title": "Kinetics of dye regeneration in liquid electrolyte unveils efficiency of 10.5% in dye-sensitized solar cells",
+      "authors": [
+        "Jonnadula Venkata Suman Krishna",
+        "Narra Vamsi Krishna",
+        "Towhid Hossain Chowdhury",
+        "Surya Prakash Singh",
+        "Idriss M. Bedja",
+        "Ashraful Islam",
+        "Lingamallu Giribabu"
+      ],
+      "venue": "Journal of Materials Chemistry C",
+      "url": "https://doi.org/10.1039/c8tc04370a",
+      "citations": 23,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2806752751",
+      "year": 2018,
+      "title": "Access to small molecule semiconductors via C–H activation for photovoltaic applications",
+      "authors": [
+        "Sanchari Shome",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Chemical Communications",
+      "url": "https://doi.org/10.1039/c8cc02706d",
+      "citations": 15,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Catalysis & synthesis"
+      ]
+    }
+  ]
+}

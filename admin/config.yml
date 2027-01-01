@@ -1,0 +1,416 @@
+# Sveltia CMS configuration for SPS Labs Portfolio
+# Before using online publishing, replace OWNER/REPO below with your GitHub repository
+# (e.g. "your-org/spsingh-portfolio") and configure your GitHub OAuth app or Sveltia Authenticator.
+# When editing locally, Sveltia CMS supports opening your local project folder directly in Chrome/Edge.
+
+backend:
+  name: github
+  repo: OWNER/REPO
+  branch: main
+
+media_folder: public/images
+public_folder: /images
+
+publish_mode: simple
+
+collections:
+  - name: site_settings
+    label: Site Settings & Navigation
+    files:
+      - name: site
+        label: Lab Info, Metrics & Footer
+        file: content/site.json
+        format: json
+        fields:
+          - { label: Lab Short Name, name: name, widget: string }
+          - { label: Full Site Name, name: fullName, widget: string }
+          - { label: Lab Subtitle, name: shortTitle, widget: string }
+          - { label: PI Display Name, name: piName, widget: string }
+          - { label: Live Website URL, name: url, widget: string, hint: "Example: https://spslabs.launchport.in" }
+          - { label: Default Share Image, name: defaultOgImage, widget: image, media_folder: public/images/people, public_folder: /images/people }
+          - { label: Tagline, name: tagline, widget: text }
+          - { label: Brand Sub-label, name: brandTag, widget: string }
+          - label: Contact Details
+            name: contact
+            widget: object
+            fields:
+              - { label: Email, name: email, widget: string }
+              - { label: Phone, name: phone, widget: string }
+              - { label: Address Lines, name: addressLines, widget: list, field: { label: Line, name: line, widget: string } }
+              - { label: Street Address, name: streetAddress, widget: string }
+              - { label: City, name: locality, widget: string }
+              - { label: State, name: region, widget: string }
+              - { label: Postal Code, name: postalCode, widget: string }
+              - { label: Country Code, name: country, widget: string }
+              - { label: Directions / Metro Note, name: metroNote, widget: text }
+          - label: External Profile Links
+            name: links
+            widget: object
+            fields:
+              - { label: Google Scholar URL, name: scholar, widget: string }
+              - { label: ORCID URL, name: orcid, widget: string }
+              - { label: CSIR-IICT URL, name: iict, widget: string }
+              - { label: CSIR-IICT Careers URL, name: iictCareers, widget: string }
+          - label: Navigation Menu
+            name: nav
+            widget: list
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Link Path, name: href, widget: string }
+              - { label: Active Key, name: key, widget: string }
+          - label: Citation & Impact Metrics
+            name: metrics
+            widget: object
+            hint: "Publication count and team counts are calculated automatically."
+            fields:
+              - { label: Total Citations, name: citations, widget: string }
+              - { label: Recent Citations, name: citationsRecent, widget: string }
+              - { label: Recent Citations Since Year, name: citationsSinceYear, widget: string }
+              - { label: h-index, name: hIndex, widget: string }
+              - { label: Recent h-index, name: hIndexRecent, widget: string }
+              - { label: i10-index, name: i10Index, widget: string }
+              - { label: Recent i10-index, name: i10IndexRecent, widget: string }
+              - { label: Total Sponsored Projects, name: sponsoredProjectsTotal, widget: number, value_type: int }
+              - { label: Years of Research, name: yearsOfResearch, widget: string }
+              - { label: Last Updated Month/Year, name: asOf, widget: string }
+          - label: Journals Marquee
+            name: journals
+            widget: list
+            field: { label: Journal Name, name: journal, widget: string }
+
+      - name: home
+        label: Home Page Text
+        file: content/home.json
+        format: json
+        fields:
+          - label: Hero Section
+            name: hero
+            widget: object
+            fields:
+              - { label: Top Badge Text, name: eyebrow, widget: string }
+              - { label: Main Heading, name: title, widget: string }
+              - { label: Subtitle, name: lead, widget: text }
+              - { label: Default 3D Molecule ID, name: defaultMolecule, widget: select, options: [bodipy, dpa-sensitizer, dbc-pyrene, nanohoop, perovskite] }
+              - label: Highlights Bar
+                name: highlights
+                widget: list
+                fields:
+                  - { label: Value, name: value, widget: string }
+                  - { label: Label, name: label, widget: string }
+                  - { label: Link, name: href, widget: string }
+                  - { label: Auto-fill From Stats (optional), name: autoKey, widget: string, required: false }
+          - label: Photophysics Pathway Steps
+            name: pathway
+            widget: object
+            fields:
+              - { label: Kicker, name: kicker, widget: string }
+              - { label: Title, name: title, widget: string }
+              - label: Steps
+                name: steps
+                widget: list
+                fields:
+                  - { label: Step Number, name: number, widget: string }
+                  - { label: Title, name: title, widget: string }
+                  - { label: Short Summary, name: summary, widget: string }
+                  - { label: Detail Kicker, name: detailKicker, widget: string }
+                  - { label: Detail Description, name: detailText, widget: text }
+                  - { label: Link URL, name: linkHref, widget: string }
+                  - { label: Link Label, name: linkLabel, widget: string }
+          - label: Join CTA Band
+            name: cta
+            widget: object
+            fields:
+              - { label: Kicker, name: kicker, widget: string }
+              - { label: Heading, name: title, widget: string }
+              - { label: Description, name: lead, widget: text }
+              - { label: Primary Button Label, name: primaryLabel, widget: string }
+              - { label: Secondary Button Label, name: secondaryLabel, widget: string }
+              - label: Role Status Rows
+                name: roles
+                widget: list
+                fields:
+                  - { label: Role, name: role, widget: string }
+                  - { label: Status, name: status, widget: string }
+
+  - name: profile
+    label: Profile (PI)
+    files:
+      - name: pi
+        label: Profile, Timeline, Awards & Patents
+        file: content/pi.json
+        format: json
+        fields:
+          - { label: Full Name, name: name, widget: string }
+          - { label: Designation, name: title, widget: string }
+          - { label: Department, name: department, widget: string }
+          - { label: Short Role Line, name: roleLine, widget: string }
+          - { label: Short Summary, name: summaryShort, widget: string }
+          - label: Portraits
+            name: portraits
+            widget: object
+            fields:
+              - label: Primary Portrait
+                name: primary
+                widget: object
+                fields:
+                  - { label: Photo, name: image, widget: image, media_folder: public/images/pi, public_folder: /images/pi }
+                  - { label: Alt Text, name: alt, widget: string }
+              - label: Office Desk Photo
+                name: officeDesk
+                widget: object
+                fields:
+                  - { label: Photo, name: image, widget: image, media_folder: public/images/pi, public_folder: /images/pi }
+                  - { label: Alt Text, name: alt, widget: string }
+              - label: Awards Cabinet Photo
+                name: awardsCabinet
+                widget: object
+                fields:
+                  - { label: Photo, name: image, widget: image, media_folder: public/images/pi, public_folder: /images/pi }
+                  - { label: Alt Text, name: alt, widget: string }
+          - { label: Biography Paragraphs, name: biography, widget: list, field: { label: Paragraph, name: paragraph, widget: text } }
+          - label: Education Timeline
+            name: education
+            widget: list
+            fields:
+              - { label: Year, name: year, widget: string }
+              - { label: Degree, name: title, widget: string }
+              - { label: Institution, name: institution, widget: string }
+          - label: Career Timeline
+            name: career
+            widget: list
+            fields:
+              - { label: Period, name: period, widget: string }
+              - { label: Role, name: role, widget: string }
+              - { label: Organization, name: organization, widget: string }
+          - label: Honours & Awards
+            name: honours
+            widget: list
+            fields:
+              - { label: Year, name: year, widget: string }
+              - { label: Award Title, name: title, widget: string }
+              - { label: Organization, name: organization, widget: string }
+          - { label: Professional Memberships, name: memberships, widget: list, field: { label: Membership, name: membership, widget: string } }
+          - label: Patents
+            name: patents
+            widget: list
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Inventors, name: inventors, widget: string }
+              - { label: Jurisdiction, name: jurisdiction, widget: string }
+              - { label: Application/Patent Number, name: number, widget: string }
+          - label: Books & Chapters
+            name: books
+            widget: list
+            fields:
+              - { label: Year, name: year, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: Publisher / Details, name: details, widget: string }
+          - label: Sponsored Projects
+            name: projects
+            widget: list
+            fields:
+              - { label: Project Title, name: title, widget: string }
+              - { label: Funder / Partner, name: funder, widget: string }
+              - { label: Role, name: role, widget: string }
+
+  - name: people_section
+    label: People & Alumni
+    files:
+      - name: people
+        label: Research Group Members
+        file: content/people.json
+        format: json
+        fields:
+          - label: Group Banner Photo
+            name: groupPhoto
+            widget: object
+            fields:
+              - { label: Photo, name: image, widget: image, media_folder: public/images/people/Group, public_folder: /images/people/Group }
+              - { label: Caption, name: caption, widget: string }
+          - label: Group Banner Carousel Slides
+            name: groupPhotos
+            widget: list
+            fields:
+              - { label: Photo, name: image, widget: image, media_folder: public/images/people/Group, public_folder: /images/people/Group }
+              - { label: Caption, name: caption, widget: string }
+              - { label: Focal Point / Crop (optional), name: objectPosition, widget: string, required: false, hint: "Example: 50% 45%" }
+          - label: PostDocs
+            name: faculty
+            widget: list
+            fields: &person_fields
+              - { label: Full Name, name: name, widget: string }
+              - { label: Role / Fellowship, name: role, widget: string }
+              - { label: Photo, name: photo, widget: image, media_folder: public/images/people, public_folder: /images/people }
+          - { label: PhD Scholars, name: phd, widget: list, fields: *person_fields }
+          - { label: Project Associates, name: staff, widget: list, fields: *person_fields }
+          - { label: PhD Alumni, name: alumni, widget: list, fields: *person_fields }
+          - { label: Alumni Summary Tags, name: alumniBreakdown, widget: list, field: { label: Tag, name: tag, widget: string } }
+
+  - name: research_section
+    label: Research Themes
+    files:
+      - name: research
+        label: Research Overview & Themes
+        file: content/research.json
+        format: json
+        fields:
+          - { label: Page Heading, name: heading, widget: string }
+          - { label: Subtitle Suffix, name: leadSuffix, widget: text }
+          - { label: Overview Paragraphs, name: overviewParagraphs, widget: list, field: { label: Paragraph, name: paragraph, widget: text } }
+          - label: Technology Transfer Card
+            name: licensing
+            widget: object
+            fields:
+              - { label: Kicker, name: kicker, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: Description, name: description, widget: text }
+          - label: Themes
+            name: themes
+            widget: list
+            fields:
+              - { label: URL Slug, name: slug, widget: string, hint: "Lowercase letters, numbers, hyphens only." }
+              - { label: Number, name: num, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: Category, name: category, widget: string }
+              - { label: 3D Molecule, name: molId, widget: select, options: [bodipy, dpa-sensitizer, dbc-pyrene, nanohoop, perovskite] }
+              - { label: Highlight Metric, name: metric, widget: string }
+              - { label: Wavelength / Tag, name: wavelength, widget: string }
+              - { label: Short Summary, name: summary, widget: text }
+              - { label: Overview Paragraphs, name: overview, widget: list, field: { label: Paragraph, name: p, widget: text } }
+              - { label: Approach Bullets, name: approach, widget: list, field: { label: Bullet, name: b, widget: text } }
+              - { label: Current Work, name: currentWork, widget: text }
+              - { label: Significance, name: significance, widget: text }
+              - { label: Tags, name: tags, widget: list, field: { label: Tag, name: t, widget: string } }
+              - { label: Key Result, name: keyResult, widget: text }
+              - { label: Co-authors, name: coauthors, widget: text }
+              - { label: Featured Paper DOIs, name: paperDois, widget: list, field: { label: DOI, name: doi, widget: string } }
+
+  - name: news_media
+    label: News & Press
+    files:
+      - name: news
+        label: Announcements & Stories
+        file: content/news.json
+        format: json
+        fields:
+          - label: News Items
+            name: items
+            widget: list
+            fields:
+              - { label: URL Slug, name: slug, widget: string }
+              - { label: Date, name: date, widget: string }
+              - { label: Category, name: kind, widget: select, options: [Award, Paper, Event, Announcement] }
+              - { label: Title, name: title, widget: string }
+              - { label: Summary, name: summary, widget: text }
+              - { label: Body Paragraphs, name: body, widget: list, field: { label: Paragraph, name: p, widget: text } }
+              - label: Links
+                name: links
+                widget: list
+                required: false
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: URL, name: url, widget: string }
+                  - { label: Internal Site Link?, name: internal, widget: boolean, default: false, required: false }
+      - name: media
+        label: Press Coverage
+        file: content/media.json
+        format: json
+        fields:
+          - label: Press Articles
+            name: items
+            widget: list
+            fields:
+              - { label: Date, name: date, widget: string }
+              - { label: Publication / Outlet, name: outlet, widget: string }
+              - { label: Headline, name: title, widget: string }
+              - { label: Short Summary, name: summary, widget: text }
+              - { label: Article URL, name: url, widget: string }
+
+  - name: gallery_section
+    label: Gallery & Covers
+    files:
+      - name: gallery
+        label: Photos & Journal Covers
+        file: content/gallery.json
+        format: json
+        fields:
+          - label: Journal Covers
+            name: journalCovers
+            widget: list
+            fields:
+              - { label: Cover Image, name: image, widget: image, media_folder: public/images/covers, public_folder: /images/covers }
+              - { label: Caption, name: caption, widget: string }
+          - label: Photo Albums
+            name: albums
+            widget: list
+            fields:
+              - { label: Album / Year Title, name: title, widget: string }
+              - label: Photos
+                name: photos
+                widget: list
+                fields:
+                  - { label: Photo, name: image, widget: image, media_folder: public/images/gallery, public_folder: /images/gallery }
+                  - { label: Caption, name: caption, widget: string }
+
+  - name: join_section
+    label: Join & Collaborators
+    files:
+      - name: join
+        label: Openings & Institutions
+        file: content/join.json
+        format: json
+        fields:
+          - { label: Page Intro, name: lead, widget: text }
+          - label: Openings Cards
+            name: openings
+            widget: list
+            fields:
+              - { label: Kicker, name: kicker, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: Description, name: description, widget: text }
+              - { label: Link Label (optional), name: linkLabel, widget: string, required: false }
+              - { label: Link URL (optional), name: linkUrl, widget: string, required: false }
+          - label: Collaboration Areas
+            name: collaborationAreas
+            widget: list
+            fields:
+              - { label: Number, name: number, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: Description, name: description, widget: text }
+          - { label: National Institutions, name: nationalInstitutions, widget: list, field: { label: Institution, name: i, widget: string } }
+          - { label: International Institutions, name: internationalInstitutions, widget: list, field: { label: Institution, name: i, widget: string } }
+          - { label: Industry Partners, name: industryPartners, widget: list, field: { label: Partner, name: i, widget: string } }
+
+  - name: publications_by_year
+    label: Publications (by Year)
+    folder: content/publications
+    extension: json
+    format: json
+    create: true
+    slug: "{{year}}"
+    identifier_field: year
+    summary: "{{year}} publications"
+    fields:
+      - { label: Year, name: year, widget: number, value_type: int }
+      - label: Papers
+        name: papers
+        widget: list
+        fields:
+          - { label: OpenAlex / Unique ID (optional), name: id, widget: string, required: false }
+          - { label: Year, name: year, widget: number, value_type: int }
+          - { label: Title, name: title, widget: string }
+          - { label: Authors, name: authors, widget: list, field: { label: Author, name: a, widget: string } }
+          - { label: Journal / Venue, name: venue, widget: string }
+          - { label: DOI or Paper URL, name: url, widget: string }
+          - { label: Citation Count, name: citations, widget: number, value_type: int, default: 0 }
+          - { label: Open Access?, name: openAccess, widget: boolean, default: false }
+          - label: Research Themes
+            name: themes
+            widget: select
+            multiple: true
+            options:
+              - Solar & energy
+              - Dyes & sensing
+              - Catalysis & synthesis
+              - Inks, dots & electronics
+              - Nanohoops & macrocycles

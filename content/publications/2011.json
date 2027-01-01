@@ -1,0 +1,295 @@
+{
+  "year": 2011,
+  "papers": [
+    {
+      "id": "W2056624469",
+      "year": 2011,
+      "title": "Photovoltaic properties of low band gap copolymers based on phenylenevinylene donor and cyanovinylene 4-nitrophenyl acceptor units",
+      "authors": [
+        "Ganesh Datt Sharma",
+        "John A. Mikroyannidis",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Organic Electronics",
+      "url": "https://doi.org/10.1016/j.orgel.2011.10.022",
+      "citations": 9,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2109500458",
+      "year": 2011,
+      "title": "Solar Energy Conversion by Dye-Sensitized Photovoltaic Cells Using High Surface Area Mesoporous Carbon Counter Electrode",
+      "authors": [
+        "Pavuluri Srinivasu",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han"
+      ],
+      "venue": "Advances in OptoElectronics",
+      "url": "https://doi.org/10.1155/2011/504217",
+      "citations": 3,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2136833228",
+      "year": 2011,
+      "title": "Dye-Sensitized Solar Cells Based on High Surface Area Nanocrystalline Zinc Oxide Spheres",
+      "authors": [
+        "Pavuluri Srinivasu",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han"
+      ],
+      "venue": "Advances in OptoElectronics",
+      "url": "https://doi.org/10.1155/2011/194508",
+      "citations": 2,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2054077764",
+      "year": 2011,
+      "title": "Novel Approach for the Synthesis of Nanocrystalline Anatase Titania and Their Photovoltaic Application",
+      "authors": [
+        "Pavuluri Srinivasu",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han"
+      ],
+      "venue": "Advances in OptoElectronics",
+      "url": "https://doi.org/10.1155/2011/539382",
+      "citations": 57,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2318103081",
+      "year": 2011,
+      "title": "Long-Wavelength Sensitization of TiO 2 by Ruthenium Diimine Compounds with Low-Lying π* Orbitals",
+      "authors": [
+        "Patrik G. Johansson",
+        "John G. Rowley",
+        "Atefeh Taheri",
+        "Gerald J. Meyer",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han"
+      ],
+      "venue": "Langmuir",
+      "url": "https://doi.org/10.1021/la202887h",
+      "citations": 43,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2126758461",
+      "year": 2011,
+      "title": "Quasi Solid-State Dye-Sensitized Solar Cell Incorporating Highly Conducting Polythiophene-Coated Carbon Nanotube Composites in Ionic Liquid",
+      "authors": [
+        "Mohammad Rezaul Karim",
+        "Ashraful Islam",
+        "Surya Prakash Singh",
+        "Liyuan Han"
+      ],
+      "venue": "Advances in OptoElectronics",
+      "url": "https://doi.org/10.1155/2011/357974",
+      "citations": 3,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2161101285",
+      "year": 2011,
+      "title": "Piperidine-Substituted Perylene Sensitizer for Dye-Sensitized Solar Cells",
+      "authors": [
+        "Joe Otsuki",
+        "Yusho Takaguchi",
+        "Daichi Takahashi",
+        "Palanisamy Kalimuthu",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han"
+      ],
+      "venue": "Advances in OptoElectronics",
+      "url": "https://doi.org/10.1155/2011/860486",
+      "citations": 9,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2325961279",
+      "year": 2011,
+      "title": "Pd(II) Catalyzed Oxidative Degradation of Paracetamol by Chloramine-T in Acidic and Alkaline Media",
+      "authors": [
+        "Ajaya Kumar Singh",
+        "Reena Negi",
+        "Bhawana Jain",
+        "Yokraj Katre",
+        "Surya Prakash Singh",
+        "Virender K. Sharma"
+      ],
+      "venue": "Industrial & Engineering Chemistry Research",
+      "url": "https://doi.org/10.1021/ie101661m",
+      "citations": 21,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2003092580",
+      "year": 2011,
+      "title": "Colloidal quantum dot solar cells",
+      "authors": [
+        "Saim Emin",
+        "Surya Prakash Singh",
+        "Liyuan Han",
+        "Norifusa Satoh",
+        "Ashraful Islam"
+      ],
+      "venue": "Solar Energy",
+      "url": "https://doi.org/10.1016/j.solener.2011.02.005",
+      "citations": 376,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Inks, dots & electronics"
+      ]
+    },
+    {
+      "id": "W2013342574",
+      "year": 2011,
+      "title": "THIOCYANATE-FREE, PANCHROMATIC RUTHENIUM (II) TERPYRIDINE SENSITIZER HAVING A TRIDENTATE DIETHYLENETRIAMINE LIGAND FOR NEAR-IR SENSITIZATION OF NANOCRYSTALINE TiO2",
+      "authors": [
+        "Ashraful Islam",
+        "Surya Prakash Singh",
+        "Liyuan Han"
+      ],
+      "venue": "Functional Materials Letters",
+      "url": "https://doi.org/10.1142/s1793604711001555",
+      "citations": 22,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2066148512",
+      "year": 2011,
+      "title": "A novel metal-free panchromatic TiO2 sensitizer based on a phenylenevinylene-conjugated unit and an indoline derivative for highly efficient dye-sensitized solar cells",
+      "authors": [
+        "Md. Akhtaruzzaman",
+        "Ashraful Islam",
+        "Fan Yang",
+        "Naoki Asao",
+        "Eunsang Kwon",
+        "Surya Prakash Singh",
+        "Liyuan Han",
+        "Yoshinori Yamamoto"
+      ],
+      "venue": "Chemical Communications",
+      "url": "https://doi.org/10.1039/c1cc15580f",
+      "citations": 73,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2171940837",
+      "year": 2011,
+      "title": "Development of a New Class of Thiocyanate-Free Cyclometalated Ruthenium(II) Complex for Sensitizing Nanocrystalline TiO2Solar Cells",
+      "authors": [
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Masatoshi Yanagida",
+        "Liyuan Han"
+      ],
+      "venue": "International Journal of Photoenergy",
+      "url": "https://doi.org/10.1155/2011/520848",
+      "citations": 26,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2035480391",
+      "year": 2011,
+      "title": "Metal-Free Counter Electrode for Efficient Dye-Sensitized Solar Cells through High Surface Area and Large Porous Carbon",
+      "authors": [
+        "Pavuluri Srinivasu",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han"
+      ],
+      "venue": "International Journal of Photoenergy",
+      "url": "https://doi.org/10.1155/2011/617439",
+      "citations": 14,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2136241948",
+      "year": 2011,
+      "title": "Synthesis and Application of New Ruthenium Complexes Containingβ-Diketonato Ligands as Sensitizers for Nanocrystalline TiO2Solar Cells",
+      "authors": [
+        "Ashraful Islam",
+        "Surya Prakash Singh",
+        "Liyuan Han"
+      ],
+      "venue": "International Journal of Photoenergy",
+      "url": "https://doi.org/10.1155/2011/204639",
+      "citations": 8,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2073970317",
+      "year": 2011,
+      "title": "Amphiphilic Ruthenium(II) Terpyridine Sensitizers with Long Alkyl Chain Substituted β-Diketonato Ligands: An Efficient Coadsorbent-Free Dye-Sensitized Solar Cells",
+      "authors": [
+        "Ashraful Islam",
+        "Surya Prakash Singh",
+        "Masatoshi Yanagida",
+        "Mohammad Rezaul Karim",
+        "Liyuan Han"
+      ],
+      "venue": "International Journal of Photoenergy",
+      "url": "https://doi.org/10.1155/2011/757421",
+      "citations": 15,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    }
+  ]
+}

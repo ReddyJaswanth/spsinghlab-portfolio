@@ -1,0 +1,181 @@
+{
+  "name": "SPS Labs",
+  "fullName": "Organic Synthesis & Catalysis Lab · CSIR–IICT",
+  "shortTitle": "Organic Synthesis & Catalysis Lab",
+  "piName": "Dr. Surya Prakash Singh, FRSC",
+  "url": "https://spslabs.launchport.in",
+  "legacyAssetHost": "https://spslabs.launchport.in/",
+  "defaultOgImage": "7aac19_c0c4b4a6376e4ccfa312fe543708028d~mv2.jpg",
+  "themeColorDark": "#060919",
+  "themeColorLight": "#f3f5fc",
+  "contact": {
+    "email": "spsingh@iict.res.in",
+    "phone": "+91 40 2719 1700",
+    "addressLines": [
+      "Department of Polymers & Functional Materials",
+      "CSIR–Indian Institute of Chemical Technology",
+      "Uppal Road, near Habsiguda Metro Station",
+      "Hyderabad, Telangana 500007, India"
+    ],
+    "streetAddress": "Uppal Road, near Habsiguda Metro Station",
+    "locality": "Hyderabad",
+    "region": "Telangana",
+    "postalCode": "500007",
+    "country": "IN",
+    "metroNote": "The nearest metro station is Habsiguda (Blue Line), a short walk from the IICT gate on Uppal Road."
+  },
+  "links": {
+    "scholar": "https://scholar.google.com/citations?hl=en&user=no1psDEAAAAJ",
+    "orcid": "https://orcid.org/0000-0001-5670-7329",
+    "iict": "https://www.iict.res.in/",
+    "iictCareers": "https://www.iict.res.in/CAREERS"
+  },
+  "tagline": "Design, synthesis and application of functional π-conjugated materials for energy conversion, catalysis and imaging.",
+  "brandTag": "CSIR–IICT",
+  "nav": [
+    {
+      "label": "Research",
+      "href": "/research/",
+      "key": "research"
+    },
+    {
+      "label": "Profile",
+      "href": "/profile/",
+      "key": "profile"
+    },
+    {
+      "label": "Publications",
+      "href": "/publications/",
+      "key": "publications"
+    },
+    {
+      "label": "People",
+      "href": "/people/",
+      "key": "people"
+    },
+    {
+      "label": "News",
+      "href": "/news/",
+      "key": "news"
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery/",
+      "key": "gallery"
+    },
+    {
+      "label": "Join",
+      "href": "/join/",
+      "key": "join"
+    }
+  ],
+  "footer": {
+    "description": "Department of Polymers & Functional Materials, CSIR–Indian Institute of Chemical Technology (CSIR–IICT), Hyderabad.",
+    "copyrightHolder": "SPS Labs · CSIR–Indian Institute of Chemical Technology",
+    "researchLinks": [
+      {
+        "label": "Research Overview",
+        "href": "/research/"
+      },
+      {
+        "label": "Organic & Indoor Photovoltaics",
+        "href": "/research/organic-solar-cells/"
+      },
+      {
+        "label": "Perovskite HTMs",
+        "href": "/research/perovskite-hole-transport/"
+      },
+      {
+        "label": "Photoredox Catalysis",
+        "href": "/research/photoredox-catalysis/"
+      },
+      {
+        "label": "Fluorescent Dyes & Sensors",
+        "href": "/research/dyes-and-sensors/"
+      },
+      {
+        "label": "Nanohoops & Macrocycles",
+        "href": "/research/nanohoops/"
+      }
+    ],
+    "labLinks": [
+      {
+        "label": "Profile (PI)",
+        "href": "/profile/"
+      },
+      {
+        "label": "Publications",
+        "href": "/publications/",
+        "includePubCount": true
+      },
+      {
+        "label": "People & Alumni",
+        "href": "/people/"
+      },
+      {
+        "label": "News & Media",
+        "href": "/news/"
+      },
+      {
+        "label": "Lab Gallery",
+        "href": "/gallery/"
+      },
+      {
+        "label": "Join & Collaborate",
+        "href": "/join/"
+      }
+    ]
+  },
+  "metrics": {
+    "citations": "11,000",
+    "citationsRecent": "5,178",
+    "citationsSinceYear": "2021",
+    "hIndex": "49",
+    "hIndexRecent": "35",
+    "i10Index": "281",
+    "i10IndexRecent": "161",
+    "sponsoredProjectsTotal": 19,
+    "yearsOfResearch": "20+",
+    "asOf": "October 2026"
+  },
+  "topicMeta": [
+    {
+      "name": "Solar & energy",
+      "color": "var(--accent-solar)"
+    },
+    {
+      "name": "Dyes & sensing",
+      "color": "var(--accent-cyan)"
+    },
+    {
+      "name": "Catalysis & synthesis",
+      "color": "var(--accent-indigo)"
+    },
+    {
+      "name": "Inks, dots & electronics",
+      "color": "var(--accent-rose)"
+    },
+    {
+      "name": "Nanohoops & macrocycles",
+      "color": "var(--accent-violet)"
+    }
+  ],
+  "journals": [
+    "Angewandte Chemie International Edition",
+    "Advanced Functional Materials",
+    "Small",
+    "Chemical Communications",
+    "Journal of Materials Chemistry A",
+    "ACS Applied Materials & Interfaces",
+    "The Journal of Physical Chemistry C",
+    "RSC Advances",
+    "Materials Chemistry Frontiers",
+    "Organic Electronics",
+    "Journal of Materials Chemistry C",
+    "Physical Chemistry Chemical Physics",
+    "The Chemical Record",
+    "Advances in OptoElectronics",
+    "Dyes and Pigments",
+    "ACS Applied Nano Materials"
+  ]
+}

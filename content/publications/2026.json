@@ -1,0 +1,240 @@
+{
+  "year": 2026,
+  "papers": [
+    {
+      "id": "W7214803023",
+      "year": 2026,
+      "title": "Donor Engineering of D–π–A Organic Sensitizers for Enhanced Indoor Dye‐Sensitized Solar Cells Using Copper‐Based Electrolytes",
+      "authors": [
+        "Derangula Venkateswarlu",
+        "Andrew Simon George",
+        "Nagaraj Sabarinathan",
+        "Suraj Soman",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Advanced Sustainable Systems",
+      "url": "https://doi.org/10.1002/adsu.70663",
+      "citations": 0,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4410391986",
+      "year": 2026,
+      "title": "Amine-free CsPbBr3 perovskite/graphene oxide nanocomposite as a potential electrode material for supercapacitor application",
+      "authors": [
+        "Dinabandhu Patra",
+        "Tanuj Kumar",
+        "Monojit Bag",
+        "Kamatham Narayanaswamy",
+        "Mahesh Kumar Ravva",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Materials Science",
+      "url": "https://doi.org/10.1007/s10853-026-13284-9",
+      "citations": 0,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W7169862056",
+      "year": 2026,
+      "title": "Cyclization Matters: Structure–Property Relationship in π‐Conjugated Donor–Acceptor Macrocycle Versus Its Linear Analogue",
+      "authors": [
+        "Deepak Kumar",
+        "Kirandeep Kaur",
+        "Phani Kumar Kodali",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Chemistry - An Asian Journal",
+      "url": "https://doi.org/10.1002/asia.70901",
+      "citations": 0,
+      "openAccess": true,
+      "themes": [
+        "Nanohoops & macrocycles"
+      ]
+    },
+    {
+      "id": "W7164856799",
+      "year": 2026,
+      "title": "Molecularly Engineered DBC‐Pyrene Hole Transport Material Achieves Dual Passivation‐Transport Functionality for Efficient and Robust Perovskite Solar Cells",
+      "authors": [
+        "Birsen Sahin",
+        "Nagaraj Sabarinathan",
+        "Murat Ebiç",
+        "Phani Kumar Kodali",
+        "Lal Chand",
+        "Muhammad Ans",
+        "Daniel Prochowicz",
+        "Pankaj Yadav",
+        "Muhittin Ünal",
+        "Zekeriya Bıyıklıoğlu",
+        "Emre Güzel",
+        "S Bahar Akin",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Small",
+      "url": "https://doi.org/10.1002/smll.202514809",
+      "citations": 1,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W7162759744",
+      "year": 2026,
+      "title": "Rational design of tetraphenylethylene-functionalized azaborines for sensitive turn-off detection of nitroaromatics",
+      "authors": [
+        "Megha Singh",
+        "Lal Chand",
+        "Phani Kumar Kodali",
+        "Tumpa Gorai",
+        "B. Sridhar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Microchemical Journal",
+      "url": "https://doi.org/10.1016/j.microc.2026.118538",
+      "citations": 1,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W7160262269",
+      "year": 2026,
+      "title": "Coordinated Interfacial Engineering and Time-Induced Bulk Trap Passivation Governing Performance Evolution in D18:Y6-Based Inverted Organic Solar Cells",
+      "authors": [
+        "Tarun",
+        "Ankita Sharma",
+        "Surya Prakash Singh",
+        "Upendra Kumar Pandey"
+      ],
+      "venue": "ACS Applied Energy Materials",
+      "url": "https://doi.org/10.1021/acsaem.6c00132",
+      "citations": 0,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W7120120694",
+      "year": 2026,
+      "title": "Recycling Silicon PV Modules: Advances, Economic Feasibility, and Policy for a Circular Solar Economy",
+      "authors": [
+        "Dileep Kumar Tiwari",
+        "Kirankumar J. Chaudhary",
+        "Sakshum Khanna",
+        "Sagar Paneliya",
+        "Abul Kalam",
+        "Daniel Prochowicz",
+        "Seçkin Akın",
+        "Surya Prakash Singh",
+        "Pankaj Yadav"
+      ],
+      "venue": "Solar RRL",
+      "url": "https://doi.org/10.1002/solr.202500759",
+      "citations": 6,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W7126077680",
+      "year": 2026,
+      "title": "Porphyrin–thieno[3,2- b ]thiophene hole-transport materials enabling the production of long-lived radical ion pairs and high-performance perovskite solar cells",
+      "authors": [
+        "Ram Ratan Kaswan",
+        "Bommaramoni Yadagiri",
+        "Jairam Tagare",
+        "Vinay Kumar",
+        "Manne Naga Rajesh",
+        "Paul A. Karr",
+        "Lingamallu Giribabu",
+        "Surya Prakash Singh",
+        "Francis D'Souza"
+      ],
+      "venue": "EES solar.",
+      "url": "https://doi.org/10.1039/d5el00203f",
+      "citations": 0,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W7166885640",
+      "year": 2026,
+      "title": "Probing the influence of connectivity and dual bridging on the structural, electronic, photophysical, supramolecular, and charge transfer properties of macrocycles and nanohoops",
+      "authors": [
+        "Phani Kumar Kodali",
+        "Sairathna Choppella",
+        "Tarun",
+        "Deepak Kumar",
+        "M. Navasharsana",
+        "Upendra Kumar Pandey",
+        "Mahesh Kumar Ravva",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Materials Chemistry Frontiers",
+      "url": "https://doi.org/10.1039/d6qm00200e",
+      "citations": 0,
+      "openAccess": false,
+      "themes": [
+        "Nanohoops & macrocycles"
+      ]
+    },
+    {
+      "id": "W7204537635",
+      "year": 2026,
+      "title": "Structurally engineered arylamine-based D–π–A dyes achieving 34% indoor efficiency with dual-species copper( ii / i ) electrolytes",
+      "authors": [
+        "Vinay Kumar",
+        "Andrew Simon George",
+        "Nagaraj Sabarinathan",
+        "Praveen Singh",
+        "Derangula Venkateswarlu",
+        "Bommaramoni Yadagiri",
+        "Suraj Soman",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Materials Chemistry C",
+      "url": "https://doi.org/10.1039/d6tc02018f",
+      "citations": 0,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W7213362055",
+      "year": 2026,
+      "title": "Bifluorenylidene-naph hole-transporting materials enable ∼25% efficient and stable perovskite solar cells",
+      "authors": [
+        "Vinay Kumar",
+        "Phani Kumar Kodali",
+        "Bommaramoni Yadagiri",
+        "Praveen Singh",
+        "Xuepeng Liu",
+        "Songyuan Dai",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Materials Chemistry Frontiers",
+      "url": "https://doi.org/10.1039/d6qm00698a",
+      "citations": 0,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "year": 2012,
+  "papers": [
+    {
+      "id": "W2046531910",
+      "year": 2012,
+      "title": "Enhanced Light‐Harvesting Capability of a Panchromatic Ru(II) Sensitizer Based on π‐Extended Terpyridine with a 4‐Methylstylryl Group for Dye‐Sensitized Solar Cells",
+      "authors": [
+        "Youhei Numata",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Munetaka Iwamura",
+        "Atsushi Imai",
+        "Koichi Nozaki",
+        "Liyuan Han"
+      ],
+      "venue": "Advanced Functional Materials",
+      "url": "https://doi.org/10.1002/adfm.201202504",
+      "citations": 97,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2118918423",
+      "year": 2012,
+      "title": "High‐efficiency polymer solar cells based on phenylenevinylene copolymer with BF2‐azopyrrole complex and CN‐PC70BM with solvent additive",
+      "authors": [
+        "Surya Prakash Singh",
+        "Ch. Pavan Kumar",
+        "Ganesh Datt Sharma",
+        "John A. Mikroyannidis",
+        "Manjeet Singh",
+        "Rajnish Kurchania"
+      ],
+      "venue": "Journal of Polymer Science Part B Polymer Physics",
+      "url": "https://doi.org/10.1002/polb.23160",
+      "citations": 7,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2007306035",
+      "year": 2012,
+      "title": "Effect of linker used in D–A–π–A metal free dyes with different π-spacers for dye sensitized solar cells",
+      "authors": [
+        "Surya Prakash Singh",
+        "Mohendra Roy",
+        "Anup Thomas",
+        "K. Bhanuprakash",
+        "Ganesh Datt Sharma"
+      ],
+      "venue": "Organic Electronics",
+      "url": "https://doi.org/10.1016/j.orgel.2012.05.013",
+      "citations": 25,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2129049982",
+      "year": 2012,
+      "title": "Synthesis of a Modified PC70BM and Its Application as an Electron Acceptor with Poly(3‐hexylthiophene) as an Electron Donor for Efficient Bulk Heterojunction Solar Cells",
+      "authors": [
+        "Surya Prakash Singh",
+        "Ch. Pavan Kumar",
+        "Ganesh Datt Sharma",
+        "Rajnish Kurchania",
+        "Mohendra Roy"
+      ],
+      "venue": "Advanced Functional Materials",
+      "url": "https://doi.org/10.1002/adfm.201200729",
+      "citations": 47,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2044056810",
+      "year": 2012,
+      "title": "Efficient bulk heterojunction solar cells based on D–A copolymers as electron donors and PC70BM as electron acceptor",
+      "authors": [
+        "Ganesh Datt Sharma",
+        "John A. Mikroyannidis",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Materials Chemistry and Physics",
+      "url": "https://doi.org/10.1016/j.matchemphys.2012.03.058",
+      "citations": 11,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2318324658",
+      "year": 2012,
+      "title": "Simple Metal-Free Organic D-π-A Dyes with Alkoxy- or Fluorine Substitutions: Application in Dye Sensitized Solar Cells",
+      "authors": [
+        "Malapaka Chandrasekharam",
+        "Barreddi Chiranjeevi",
+        "Kankatala S. V. Gupta",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "M. Lakshmi Kantam"
+      ],
+      "venue": "Journal of Nanoscience and Nanotechnology",
+      "url": "https://doi.org/10.1166/jnn.2012.6183",
+      "citations": 16,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2061652157",
+      "year": 2012,
+      "title": "Solution processed bulk heterojunction polymer solar cells with low band gap DPP-CN small molecule sensitizer",
+      "authors": [
+        "Ganesh Datt Sharma",
+        "Surya Prakash Singh",
+        "Mohendra Roy",
+        "John A. Mikroyannidis"
+      ],
+      "venue": "Organic Electronics",
+      "url": "https://doi.org/10.1016/j.orgel.2012.05.015",
+      "citations": 48,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2097496972",
+      "year": 2012,
+      "title": "Micelle catalyzed oxidative degradation of norfloxacin by chloramine-T",
+      "authors": [
+        "Alpa Shrivastava",
+        "Ajaya Kumar Singh",
+        "Neerja Sachdev",
+        "Dilip Raj Shrivastava",
+        "Yokraj Katre",
+        "Surya Prakash Singh",
+        "Man Singh",
+        "Juan Carlos Mejuto"
+      ],
+      "venue": "Journal of Molecular Catalysis A Chemical",
+      "url": "https://doi.org/10.1016/j.molcata.2012.04.004",
+      "citations": 19,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2031615471",
+      "year": 2012,
+      "title": "Intelligent Materials for Solar Cells",
+      "authors": [
+        "Surya Prakash Singh",
+        "Ashraful Islam"
+      ],
+      "venue": "Advances in OptoElectronics",
+      "url": "https://doi.org/10.1155/2012/919728",
+      "citations": 1,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2328806315",
+      "year": 2012,
+      "title": "New Triphenylamine-Based Organic Dyes with Different Numbers of Anchoring Groups for Dye-Sensitized Solar Cells",
+      "authors": [
+        "Surya Prakash Singh",
+        "Mohendra Roy",
+        "K. R. Justin Thomas",
+        "Shalini Balaiah",
+        "K. Bhanuprakash",
+        "Ganesh Datt Sharma"
+      ],
+      "venue": "The Journal of Physical Chemistry C",
+      "url": "https://doi.org/10.1021/jp210971u",
+      "citations": 82,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2140158925",
+      "year": 2012,
+      "title": "Photophysical, electrochemical and photovoltaic properties of dye sensitized solar cells using a series of pyridyl functionalized porphyrin dyes",
+      "authors": [
+        "Dimitra Daphnomili",
+        "Γεώργιος Λάνδρου",
+        "Surya Prakash Singh",
+        "Anup Thomas",
+        "Kada Yesudas",
+        "K. Bhanuprakash",
+        "Ganesh Datt Sharma",
+        "Athanassios Georgios Coutsolelos"
+      ],
+      "venue": "RSC Advances",
+      "url": "https://doi.org/10.1039/c2ra22129b",
+      "citations": 94,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2037533856",
+      "year": 2012,
+      "title": "Functionalized styryl bipyridine as a superior chelate for a ruthenium sensitizer in dye sensitized solar cells",
+      "authors": [
+        "Malapaka Chandrasekharam",
+        "Suresh Thogiti",
+        "Surya Prakash Singh",
+        "B. Priyanka",
+        "K. Bhanuprakash",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "M. Lakshmi Kantam"
+      ],
+      "venue": "Dalton Transactions",
+      "url": "https://doi.org/10.1039/c2dt30688c",
+      "citations": 34,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2056267308",
+      "year": 2012,
+      "title": "Efficient thiocyanate-free sensitizer: a viable alternative to N719 dye for dye-sensitized solar cells",
+      "authors": [
+        "Surya Prakash Singh",
+        "Kankatala S. V. Gupta",
+        "Ganesh Datt Sharma",
+        "Ashraful Islam",
+        "Liyuan Han"
+      ],
+      "venue": "Dalton Transactions",
+      "url": "https://doi.org/10.1039/c2dt30697b",
+      "citations": 27,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2001683281",
+      "year": 2012,
+      "title": "One bipyridine and triple advantages: tailoring ancillary ligands in ruthenium complexes for efficient sensitization in dye solar cells",
+      "authors": [
+        "Malapaka Chandrasekharam",
+        "Anil Reddy Marri",
+        "Surya Prakash Singh",
+        "B. Priyanka",
+        "K. Bhanuprakash",
+        "M. Lakshmi Kantam",
+        "Ashraful Islam",
+        "Liyuan Han"
+      ],
+      "venue": "Journal of Materials Chemistry",
+      "url": "https://doi.org/10.1039/c2jm34558g",
+      "citations": 22,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2053025271",
+      "year": 2012,
+      "title": "Highly efficient nanoporous graphitic carbon with tunable textural properties for dye-sensitized solar cells",
+      "authors": [
+        "Pavuluri Srinivasu",
+        "Ashraful Islam",
+        "Surya Prakash Singh",
+        "Liyuan Han",
+        "M. Lakshmi Kantam",
+        "Suresh K. Bhargava"
+      ],
+      "venue": "Journal of Materials Chemistry",
+      "url": "https://doi.org/10.1039/c2jm33498d",
+      "citations": 38,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2019271842",
+      "year": 2012,
+      "title": "Improvement in the power conversion efficiency of thiocyanate-free Ru(ii) based dye sensitized solar cells by cosensitization with a metal-free dye",
+      "authors": [
+        "Ganesh Datt Sharma",
+        "Mohendra Roy",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Materials Chemistry",
+      "url": "https://doi.org/10.1039/c2jm33335j",
+      "citations": 26,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    }
+  ]
+}

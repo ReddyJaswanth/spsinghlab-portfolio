@@ -1,0 +1,124 @@
+{
+  "hero": {
+    "eyebrow": "CSIR-IICT · Hyderabad",
+    "title": "Polymers & Functional Materials Lab",
+    "lead": "Molecular design of functional π-conjugated materials for photovoltaics, photoredox catalysis and bioimaging.",
+    "defaultMolecule": "bodipy",
+    "primaryCta": {
+      "label": "Explore our research",
+      "href": "/research/"
+    },
+    "publicationsCtaLabel": "Publications",
+    "joinCta": {
+      "label": "Join the group",
+      "href": "/join/"
+    },
+    "highlights": [
+      {
+        "value": "20+ yrs",
+        "label": "Light-harvesting research",
+        "href": "/research/"
+      },
+      {
+        "value": "19",
+        "label": "Sponsored projects",
+        "href": "/profile/",
+        "autoKey": "sponsoredProjectsTotal"
+      },
+      {
+        "value": "16",
+        "label": "PhD graduates",
+        "href": "/people/",
+        "autoKey": "alumniCount"
+      },
+      {
+        "value": "TCI",
+        "label": "BODIPY Licence",
+        "href": "/research/dyes-and-sensors/"
+      }
+    ]
+  },
+  "pathway": {
+    "kicker": "Photophysics & Molecular Design",
+    "title": "Photon excitation, charge separation, and selective bond formation",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Chromophore Synthesis",
+        "summary": "Tailored D–π–A dyes, BODIPY cores, strained nanohoops & heterocycles",
+        "detailKicker": "Step 01 · Synthetic Design",
+        "detailText": "Direct C–H arylation, metal-free visible-light couplings, and ring-closing macrocyclisations build π-conjugated donors, acceptors, BODIPY cores, and [n]cycloparaphenylene hoops with minimal toxic byproducts.",
+        "linkHref": "/research/organic-solar-cells/",
+        "linkLabel": "Explore D–π–A & acceptor synthesis →"
+      },
+      {
+        "number": "02",
+        "title": "Excited-State Control",
+        "summary": "TD-DFT energy alignment, HOMO–LUMO tuning & Lewis-basic passivation",
+        "detailKicker": "Step 02 · Spectroscopy & Computation",
+        "detailText": "Steady-state/time-resolved photophysics, cyclic voltammetry, and DFT/TD-DFT calculations map HOMO–LUMO gaps, intramolecular charge transfer, and Lewis-basic defect passivation.",
+        "linkHref": "/research/perovskite-hole-transport/",
+        "linkLabel": "Explore HOMO–LUMO & passivation control →"
+      },
+      {
+        "number": "03",
+        "title": "Devices, Catalysis & Probes",
+        "summary": "34% indoor photovoltaics, ~25% perovskite cells & mitochondrial imaging",
+        "detailKicker": "Step 03 · Functional Impact",
+        "detailText": "Validated materials power 34% indoor DSSCs, ~25% stable perovskite solar cells, visible-light C–N/C–H catalysis, and TCI-licensed mitochondrial BODIPY probes.",
+        "linkHref": "/research/dyes-and-sensors/",
+        "linkLabel": "Explore probes, devices & catalysis →"
+      }
+    ]
+  },
+  "sections": {
+    "researchKicker": "Research · Overview",
+    "researchTitle": "Light-harvesting molecules, from design to device",
+    "researchMore": "Full research overview →",
+    "areasKicker": "Areas currently working on",
+    "areasTitle": "Five themes, one thread: π-conjugated molecules with a purpose",
+    "piKicker": "Principal Investigator",
+    "piBioShort": "Dr. Singh received his PhD from the University of Allahabad in 2005 and held research and faculty appointments at Nagoya Institute of Technology, Osaka University and Japan’s National Institute for Materials Science (NIMS), Tsukuba, before joining CSIR–IICT in 2011.",
+    "piHighlights": [
+      "Elected Fellow (FNASc), National Academy of Sciences, India (2026)",
+      "MRSI Medal (2025) · INSA Distinguished Lecture Fellowship (2025 — first from CSIR–IICT)",
+      "CRSI Bronze Medal (2024) · Fellow, Royal Society of Chemistry (2021)"
+    ],
+    "pubsKicker": "Publications",
+    "pubsTitle": "Recent peer-reviewed papers",
+    "recentPubsCount": 5,
+    "peopleKicker": "People",
+    "peopleTitle": "The research group",
+    "newsKicker": "News & Media",
+    "newsTitle": "Latest highlights & press articles",
+    "recentNewsCount": 3,
+    "galleryKicker": "Gallery",
+    "galleryTitle": "Life in the lab",
+    "galleryPreviewCount": 6
+  },
+  "cta": {
+    "kicker": "Join us",
+    "title": "PhD, postdoctoral and project enquiries are welcome.",
+    "lead": "We welcome PhD applicants (via AcSIR), postdoctoral researchers and industry partners interested in developing new molecules for light, energy and sensing applications.",
+    "primaryLabel": "Email the PI",
+    "secondaryLabel": "Openings & collaborations",
+    "roles": [
+      {
+        "role": "PhD students (AcSIR)",
+        "status": "Enquire"
+      },
+      {
+        "role": "Postdoctoral fellows (NPDF / RA)",
+        "status": "Enquire"
+      },
+      {
+        "role": "Project positions",
+        "status": "Via CSIR–IICT"
+      },
+      {
+        "role": "Collaborations & synthesis",
+        "status": "Open"
+      }
+    ]
+  }
+}

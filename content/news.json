@@ -1,0 +1,99 @@
+{
+  "items": [
+    {
+      "slug": "2026-09-nasi-fellow",
+      "date": "11 Sep 2026",
+      "kind": "Award",
+      "title": "Dr. Singh elected Fellow of the National Academy of Sciences, India",
+      "summary": "The National Academy of Sciences, India (NASI) has elected Dr. Surya Prakash Singh a Fellow in recognition of his contributions to the chemical sciences.",
+      "body": [
+        "The National Academy of Sciences, India (NASI) has elected Dr. Surya Prakash Singh, Senior Principal Scientist at CSIR-IICT, as a Fellow of the Academy. The fellowship recognises his contributions to the design of functional materials for energy and industrial chemistry.",
+        "Dr. Singh will be formally inducted as a Fellow (FNASc) at the 96th Annual Session of the Academy at Banaras Hindu University, Varanasi, on 3 December 2026.",
+        "Dr. Singh previously received the NASI–Young Scientist Platinum Jubilee Award in 2012."
+      ],
+      "links": [
+        {
+          "label": "Telangana Today coverage",
+          "url": "https://telanganatoday.com/surya-prakash-singh-elected-national-academy-of-sciences-fellow"
+        }
+      ]
+    },
+    {
+      "slug": "2026-06-dbc-pyrene-small",
+      "date": "15 Jun 2026",
+      "kind": "Paper",
+      "title": "New hole-transport material for stable perovskite solar cells published in Small",
+      "summary": "A DBC–pyrene hole-transport material that combines charge extraction with defect passivation yields efficient and robust perovskite solar cells.",
+      "body": [
+        "Hole-transport materials in perovskite solar cells are typically costly and depend on hygroscopic dopants that compromise long-term stability.",
+        "In a new paper in Small, the group reports a DBC–pyrene hole-transport material that both extracts holes from the perovskite absorber and passivates defects at its surface, delivering efficient and robust devices.",
+        "Paper: Molecularly Engineered DBC-Pyrene Hole Transport Material Achieves Dual Passivation-Transport Functionality for Efficient and Robust Perovskite Solar Cells, Small (2026)."
+      ],
+      "links": [
+        {
+          "label": "Read paper (DOI)",
+          "url": "https://doi.org/10.1002/smll.202514809"
+        }
+      ]
+    },
+    {
+      "slug": "2025-mrsi-medal",
+      "date": "22 Dec 2025",
+      "kind": "Award",
+      "title": "MRSI Medal 2025",
+      "summary": "The Materials Research Society of India has awarded Dr. Singh the MRSI Medal for 2025 for his contributions to advanced functional materials.",
+      "body": [
+        "The Materials Research Society of India (MRSI) has conferred its 2025 MRSI Medal on Dr. Surya Prakash Singh in recognition of his work on advanced functional materials.",
+        "The citation highlights the group’s molecularly engineered photosensitisers for solar cells and its stable, low-toxicity BODIPY fluorophores for mitochondrial tracking."
+      ],
+      "links": [
+        {
+          "label": "Telangana Today coverage",
+          "url": "https://telanganatoday.com/hyderabad-iict-scientist-dr-surya-prakash-singh-receives-mrsi-medal-for-2025"
+        },
+        {
+          "label": "Deccan Chronicle coverage",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/csir-iict-scientist-bags-25-mrsi-medal-1925745"
+        }
+      ]
+    },
+    {
+      "slug": "2025-samyukth-posters",
+      "date": "12 Dec 2025",
+      "kind": "Event",
+      "title": "Group members present at Samyukth 2025",
+      "summary": "Group members presented their latest work on solar-cell materials, catalysis and sensors at Samyukth 2025.",
+      "body": [
+        "Several members of the group presented posters at Samyukth 2025 at CSIR-IICT, covering new dyes for indoor solar cells, hole-transport materials for perovskite cells, light-driven reactions and fluorescent sensors."
+      ],
+      "links": [
+        {
+          "label": "View Samyukth photos in Gallery",
+          "url": "/gallery/",
+          "internal": true
+        }
+      ]
+    },
+    {
+      "slug": "2025-05-insa-distinguished-lecture",
+      "date": "13 May 2025",
+      "kind": "Award",
+      "title": "INSA Distinguished Lecture Fellowship 2025",
+      "summary": "Dr. Singh is the first researcher from CSIR-IICT and Hyderabad to receive the Indian National Science Academy’s Distinguished Lecture Fellowship.",
+      "body": [
+        "The Indian National Science Academy (INSA) has awarded Dr. Surya Prakash Singh its Distinguished Lecture Fellowship for 2025. He is the first researcher from CSIR-IICT, and from Hyderabad, to receive the fellowship.",
+        "The award recognises the group’s work on molecular photosensitisers for dye-sensitised, organic and perovskite solar cells, and on neutral, non-toxic and highly fluorescent BODIPY dyes for mitochondrial imaging."
+      ],
+      "links": [
+        {
+          "label": "The Hindu coverage",
+          "url": "https://www.thehindu.com/news/national/telangana/surya-prakash-singh-is-first-researcher-from-csir-iict-to-receive-insa-distinguished-lecture-fellowship/article69570937.ece"
+        },
+        {
+          "label": "Telangana Today coverage",
+          "url": "https://telanganatoday.com/hyderabad-iict-scientist-awarded-prestigious-insa-distinguished-lecture-fellowship"
+        }
+      ]
+    }
+  ]
+}

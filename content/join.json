@@ -1,0 +1,97 @@
+{
+  "lead": "We welcome enquiries from prospective PhD students, postdoctoral researchers, and academic or industrial partners interested in collaboration.",
+  "openings": [
+    {
+      "kicker": "AcSIR at CSIR–IICT",
+      "title": "PhD positions",
+      "description": "Students with a CSIR/UGC-JRF, DST-INSPIRE or equivalent fellowship can register for a PhD through AcSIR at CSIR–IICT. Write to Dr. Singh with your CV and research interests."
+    },
+    {
+      "kicker": "National Fellowships",
+      "title": "Postdoctoral fellows",
+      "description": "We support applications for NPDF, DST-INSPIRE Faculty, CSIR-RA and similar fellowships in organic synthesis, organic electronics and photocatalysis."
+    },
+    {
+      "kicker": "Funded Programmes",
+      "title": "Project positions",
+      "description": "Project Associate and Senior Project Associate positions become available on funded projects and are advertised on the CSIR–IICT careers page.",
+      "linkLabel": "CSIR–IICT careers page",
+      "linkUrl": "https://www.iict.res.in/CAREERS"
+    }
+  ],
+  "collaborationAreas": [
+    {
+      "number": "01",
+      "title": "Custom synthesis",
+      "description": "Design and synthesis of dyes and π-conjugated molecules to specification."
+    },
+    {
+      "number": "02",
+      "title": "Photovoltaic materials",
+      "description": "Sensitizers, non-fullerene acceptors and hole-transport materials, with device partners."
+    },
+    {
+      "number": "03",
+      "title": "Photoredox chemistry",
+      "description": "Visible-light routes to C–H functionalisation and C–N bond formation."
+    },
+    {
+      "number": "04",
+      "title": "Fluorescent probes",
+      "description": "BODIPY and aza-BODIPY dyes for imaging and turn-on / turn-off sensing."
+    },
+    {
+      "number": "05",
+      "title": "Sponsored research",
+      "description": "Industry and academic projects through CSIR-IICT’s collaboration framework."
+    },
+    {
+      "number": "06",
+      "title": "Research training",
+      "description": "PhD (via AcSIR), postdoctoral and project positions."
+    }
+  ],
+  "nationalInstitutions": [
+    "CSIR–National Physical Laboratory, New Delhi",
+    "CSIR–National Institute for Interdisciplinary Science and Technology, Thiruvananthapuram",
+    "CSIR–Central Mechanical Engineering Research Institute, Durgapur",
+    "Bhabha Atomic Research Centre, Mumbai",
+    "Defence Laboratory, Jodhpur",
+    "Indian Institute of Technology Kanpur",
+    "Indian Institute of Technology Mandi",
+    "Indian Institute of Technology Roorkee",
+    "LNM Institute of Information Technology, Jaipur",
+    "SRM University-AP, Amaravati",
+    "Pandit Deendayal Energy University, Gandhinagar",
+    "Maulana Azad National Institute of Technology, Bhopal",
+    "University of Allahabad, Prayagraj",
+    "Jai Narain Vyas University, Jodhpur"
+  ],
+  "internationalInstitutions": [
+    "National Institute for Materials Science (NIMS), Japan",
+    "Osaka University, Japan",
+    "Kyoto University, Japan",
+    "Kyushu Institute of Technology, Japan",
+    "Nagoya Institute of Technology, Japan",
+    "King Saud University, Saudi Arabia",
+    "Institute of Physical Chemistry, Polish Academy of Sciences, Poland",
+    "University of Patras, Greece",
+    "University of Crete, Greece",
+    "Florida Institute of Technology, USA",
+    "Khalifa University, UAE",
+    "Necmettin Erbakan University, Türkiye",
+    "National University of Malaysia (UKM), Malaysia"
+  ],
+  "industryPartners": [
+    "Tokyo Chemical Industry (TCI), Japan"
+  ],
+  "form": {
+    "enquiryTypes": [
+      "PhD student",
+      "Postdoctoral fellow",
+      "Project position",
+      "Collaboration"
+    ],
+    "note": "Opens your email client with the message pre-filled. Attach your CV before sending."
+  }
+}

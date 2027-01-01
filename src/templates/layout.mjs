@@ -1,18 +1,8 @@
-import { SITE } from '../data/lab.mjs';
+import { esc } from '../lib/html.mjs';
 import { buildSeoHead, getRouteMeta } from './seo.mjs';
 
-const NAV_ITEMS = [
-  { href: '/research/', label: 'Research', key: 'research' },
-  { href: '/pi/', label: 'PI', key: 'pi' },
-  { href: '/publications/', label: 'Publications', key: 'publications' },
-  { href: '/people/', label: 'People', key: 'people' },
-  { href: '/news/', label: 'News', key: 'news' },
-  { href: '/gallery/', label: 'Gallery', key: 'gallery' },
-  { href: '/join/', label: 'Join', key: 'join' }
-];
-
 export function labLogoSvg() {
-  return `<svg class="brand-mark" width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+  return `<svg class="brand-mark" width="34" height="34" viewBox="0 0 64 64" fill="none" aria-hidden="true">
     <defs>
       <linearGradient id="sps-grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
         <stop offset="0%" stop-color="var(--accent-cyan)"/>
@@ -29,10 +19,16 @@ export function labLogoSvg() {
   </svg>`;
 }
 
-export function renderLayout({ routePath, bodyHtml, criticalCss, mainCssPath, mainJsPath, molJsPath, hasMol3d = false }) {
-  const seoMeta = getRouteMeta(routePath);
-  const seoHead = buildSeoHead({ routePath, ...seoMeta });
+export function renderLayout({ routePath, bodyHtml, content, stats, criticalCss, mainCssPath, mainJsPath, molJsPath, hasMol3d = false }) {
+  const { site } = content;
+  const seoMeta = getRouteMeta(routePath, content, stats);
+  const seoHead = buildSeoHead({ routePath, content, ...seoMeta });
   const activeKey = routePath === '/' ? '' : routePath.split('/')[1];
+
+  const navItems = site.nav || [];
+  const footer = site.footer || {};
+  const researchLinks = footer.researchLinks || [];
+  const labLinks = footer.labLinks || [];
 
   return `<!doctype html>
 <html lang="en" data-theme="dark">
@@ -61,18 +57,24 @@ export function renderLayout({ routePath, bodyHtml, criticalCss, mainCssPath, ma
       <a class="brand" href="/">
         ${labLogoSvg()}
         <span class="brand-text">
-          <strong>SPS Labs</strong>
-          <small>CSIR–IICT</small>
+          <strong>${esc(site.name)}</strong>
+          <small>${esc(site.brandTag || 'CSIR–IICT')}</small>
         </span>
       </a>
       <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
         <ul>
-          ${NAV_ITEMS.map(item => `<li><a href="${item.href}"${activeKey === item.key ? ' aria-current="page" class="cur"' : ''}>${item.label}</a></li>`).join('')}
+          ${navItems.map(item => `<li><a href="${esc(item.href)}"${activeKey === item.key ? ' aria-current="page" class="cur"' : ''}>${esc(item.label)}</a></li>`).join('')}
         </ul>
       </nav>
       <div class="nav-actions">
         <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light theme" aria-pressed="false">
-          <span class="theme-dot" aria-hidden="true"></span>
+          <svg class="theme-icon icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="theme-icon icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
           <span class="theme-label">Light</span>
         </button>
         <button id="menu-toggle" class="menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
@@ -91,55 +93,45 @@ export function renderLayout({ routePath, bodyHtml, criticalCss, mainCssPath, ma
           <div class="brand-inline">
             ${labLogoSvg()}
             <div>
-              <strong>SPS Labs</strong>
-              <div class="mono footer-sub-tag">Organic Synthesis &amp; Catalysis Lab</div>
+              <strong>${esc(site.name)}</strong>
+              <div class="mono footer-sub-tag">${esc(site.shortTitle)}</div>
             </div>
           </div>
-          <p class="footer-desc">Department of Polymers &amp; Functional Materials, CSIR–Indian Institute of Chemical Technology (CSIR–IICT), Hyderabad.</p>
+          <p class="footer-desc">${esc(footer.description)}</p>
           <div class="footer-ext-row">
-            <a class="footer-pill" href="${SITE.scholar}" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
-            <a class="footer-pill" href="${SITE.orcid}" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
-            <a class="footer-pill" href="${SITE.iict}" target="_blank" rel="noopener noreferrer">CSIR–IICT ↗</a>
+            <a class="footer-pill" href="${esc(site.links.scholar)}" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
+            <a class="footer-pill" href="${esc(site.links.orcid)}" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
+            <a class="footer-pill" href="${esc(site.links.iict)}" target="_blank" rel="noopener noreferrer">CSIR–IICT ↗</a>
           </div>
         </div>
 
         <div class="footer-col">
           <h2 class="footer-heading">Research</h2>
           <ul class="footer-list">
-            <li><a href="/research/">Research Overview</a></li>
-            <li><a href="/research/organic-solar-cells/">Organic &amp; Indoor Photovoltaics</a></li>
-            <li><a href="/research/perovskite-hole-transport/">Perovskite HTMs</a></li>
-            <li><a href="/research/photoredox-catalysis/">Photoredox Catalysis</a></li>
-            <li><a href="/research/dyes-and-sensors/">Fluorescent Dyes &amp; Sensors</a></li>
-            <li><a href="/research/nanohoops/">Nanohoops &amp; Macrocycles</a></li>
+            ${researchLinks.map(l => `<li><a href="${esc(l.href)}">${esc(l.label)}</a></li>`).join('')}
           </ul>
         </div>
 
         <div class="footer-col">
           <h2 class="footer-heading">Laboratory</h2>
           <ul class="footer-list">
-            <li><a href="/pi/">Principal Investigator</a></li>
-            <li><a href="/publications/">255 Publications</a></li>
-            <li><a href="/people/">People &amp; Alumni</a></li>
-            <li><a href="/news/">News &amp; Media</a></li>
-            <li><a href="/gallery/">Lab Gallery</a></li>
-            <li><a href="/join/">Join &amp; Collaborate</a></li>
+            ${labLinks.map(l => `<li><a href="${esc(l.href)}">${l.includePubCount ? `${stats.totalPubs} ` : ''}${esc(l.label)}</a></li>`).join('')}
           </ul>
         </div>
 
         <div class="footer-col">
           <h2 class="footer-heading">Contact</h2>
           <address class="footer-address">
-            <div><a href="mailto:${SITE.mail}">${SITE.mail}</a></div>
-            <div>${SITE.phone}</div>
-            <div>Uppal Road, near Habsiguda Metro Station</div>
-            <div>Hyderabad, Telangana 500007, India</div>
+            <div><a href="mailto:${esc(site.contact.email)}">${esc(site.contact.email)}</a></div>
+            <div>${esc(site.contact.phone)}</div>
+            <div>${esc(site.contact.streetAddress)}</div>
+            <div>${esc(site.contact.locality)}, ${esc(site.contact.region)} ${esc(site.contact.postalCode)}, India</div>
           </address>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 SPS Labs · CSIR–Indian Institute of Chemical Technology</span>
+        <span>© ${stats.copyrightYear} ${esc(footer.copyrightHolder)}</span>
         <a class="footer-top" href="#main-content">Back to top ↑</a>
       </div>
     </div>
@@ -152,6 +144,10 @@ export function renderLayout({ routePath, bodyHtml, criticalCss, mainCssPath, ma
       <figcaption id="lb-cap"></figcaption>
     </figure>
     <button type="button" class="lb-next" aria-label="Next photograph">›</button>
+    <div class="lb-mobile-nav">
+      <button type="button" class="lb-prev" aria-label="Previous photograph">‹ Prev</button>
+      <button type="button" class="lb-next" aria-label="Next photograph">Next ›</button>
+    </div>
   </div>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   <script type="module" src="${mainJsPath}"></script>

@@ -1,0 +1,272 @@
+{
+  "year": 2024,
+  "papers": [
+    {
+      "id": "W4405617118",
+      "year": 2024,
+      "title": "Novel Low‐Bandgap Organic Dyads Derived from Diketopyrrolopyrrole for Efficient Single‐Component Organic Solar Cells",
+      "authors": [
+        "Bommaramoni Yadagiri",
+        "Kamatham Narayanaswamy",
+        "Vinay Kumar",
+        "Hemalatha Maricherla",
+        "Mahesh Kumar Ravva",
+        "Surya Prakash Singh",
+        "Ganesh Datt Sharma"
+      ],
+      "venue": "Solar RRL",
+      "url": "https://doi.org/10.1002/solr.202400749",
+      "citations": 6,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4404196015",
+      "year": 2024,
+      "title": "Organic BODIPY Based Gels: Optical, Electrochemical and Self‐Assembly Properties",
+      "authors": [
+        "R. Srinivasa Rao",
+        "G. Hanumantha Rao",
+        "Addanki Venkateswararao",
+        "Shaik Nizamuddin",
+        "Kamatham Narayanaswamy",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Chemistry - An Asian Journal",
+      "url": "https://doi.org/10.1002/asia.202400807",
+      "citations": 2,
+      "openAccess": true,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4402272291",
+      "year": 2024,
+      "title": "Synthesis of Diketopyrrolopyrrole Based Photoactive Materials via Photoredox C−H Activation",
+      "authors": [
+        "Vinay Kumar",
+        "Bommaramoni Yadagiri",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ChemPhotoChem",
+      "url": "https://doi.org/10.1002/cptc.202400069",
+      "citations": 0,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W4400465999",
+      "year": 2024,
+      "title": "Amine-Free CsPbBr3 Perovskite Nanocrystals with a Near-Unity Photoluminescence Quantum Yield for a Superfast Photodetector",
+      "authors": [
+        "Dinabandhu Patra",
+        "Ankush Saini",
+        "Monojit Bag",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Applied Nano Materials",
+      "url": "https://doi.org/10.1021/acsanm.4c02311",
+      "citations": 13,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4400107313",
+      "year": 2024,
+      "title": "Exploring synthesis, characterization, and computational insights into indacenodithiophene-based hole transporting materials for enhanced perovskite solar cell applications",
+      "authors": [
+        "Afzal Siddiqui",
+        "Suman",
+        "Sheik Haseena",
+        "Kamatham Narayanaswamy",
+        "Mahesh Kumar Ravva",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Solar Energy",
+      "url": "https://doi.org/10.1016/j.solener.2024.112732",
+      "citations": 6,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4396988525",
+      "year": 2024,
+      "title": "Excited Charge Separation in a π-Interacting Phenothiazine–Zinc Porphyrin–Fullerene Donor–Acceptor Conjugate",
+      "authors": [
+        "Bommaramoni Yadagiri",
+        "Ram Ratan Kaswan",
+        "Jairam Tagare",
+        "Vinay Kumar",
+        "Manne Naga Rajesh",
+        "Surya Prakash Singh",
+        "Paul A. Karr",
+        "Francis Wallace D'Souza",
+        "Lingamallu Giribabu"
+      ],
+      "venue": "The Journal of Physical Chemistry A",
+      "url": "https://doi.org/10.1021/acs.jpca.4c00976",
+      "citations": 14,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W4394842837",
+      "year": 2024,
+      "title": "Mn-Doped CsPbCl 3 Perovskite Nanocrystal via Surface Engineering with Thiophene-2-Carboxylic Acid: Implications for Photoresponse Study",
+      "authors": [
+        "Swetha Thokala",
+        "Dinabandhu Patra",
+        "Surya Prakash Singh"
+      ],
+      "venue": "ACS Applied Nano Materials",
+      "url": "https://doi.org/10.1021/acsanm.4c01433",
+      "citations": 13,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4394693502",
+      "year": 2024,
+      "title": "Stereo and regioselective addition of N-heterocycles on internal alkynes through C N bond formations",
+      "authors": [
+        "Nagaraj Sabarinathan",
+        "Ganesh Udari",
+        "Balasubramanian Sridhar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Tetrahedron Letters",
+      "url": "https://doi.org/10.1016/j.tetlet.2024.155055",
+      "citations": 1,
+      "openAccess": true,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W4393199884",
+      "year": 2024,
+      "title": "Molecularly Engineered Multifunctional Bridging Layer Derived from Dithiafulavene Capped Spiroxanthene for Stable and Efficient Perovskite Solar Cells",
+      "authors": [
+        "Afzal Siddiqui",
+        "Faranak Sadegh",
+        "Phani Kumar Kodali",
+        "Priksha Rana",
+        "Pankaj Yadav",
+        "Daniel Prochowicz",
+        "Surya Prakash Singh",
+        "Seçkin Akın"
+      ],
+      "venue": "ACS Applied Materials & Interfaces",
+      "url": "https://doi.org/10.1021/acsami.3c19619",
+      "citations": 14,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4391955003",
+      "year": 2024,
+      "title": "Molecular modification of spiro[fluorene-9,9′-xanthene]-based dopant-free hole transporting materials for perovskite solar cells",
+      "authors": [
+        "Vinay Bhushan Kumar",
+        "Deepak Kumar",
+        "Rohit D. Chavan",
+        "Phani Kumar Kodali",
+        "Bommaramoni Yadagiri",
+        "Muhammad Ans",
+        "Joanna Kruszyńska",
+        "Apurba Mahapatra",
+        "Jan Nawrocki",
+        "Kostiantyn Nikiforow",
+        "Nada Mrkyvkova",
+        "Peter Šiffalovič",
+        "Pankaj Yadav",
+        "Seçkin Akın",
+        "Surya Prakash Singh",
+        "Daniel Prochowicz"
+      ],
+      "venue": "Journal of Materials Chemistry A",
+      "url": "https://doi.org/10.1039/d3ta07851e",
+      "citations": 38,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4403304989",
+      "year": 2024,
+      "title": "Impact of tailoring BTBT-based hole-transporting materials on perovskite photovoltaics under indoor illumination",
+      "authors": [
+        "Lal Chand",
+        "Prasun Kumar",
+        "Rahul Tiwari",
+        "Milon Kundar",
+        "Suman Kalyan Pal",
+        "Vibha Saxena",
+        "Ranbir Singh",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Sustainable Energy & Fuels",
+      "url": "https://doi.org/10.1039/d4se00998c",
+      "citations": 11,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W4402489523",
+      "year": 2024,
+      "title": "Ambipolar macrocycle derived from spiro-xanthene and carbazole: synthesis, structure–property relationships, electronic properties and host–guest investigation",
+      "authors": [
+        "Phani Kumar Kodali",
+        "Sairathna Choppella",
+        "Ankita Ankita",
+        "Deepak Kumar",
+        "Upendra Kumar Pandey",
+        "Mahesh Kumar Ravva",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Chemical Communications",
+      "url": "https://doi.org/10.1039/d4cc03440f",
+      "citations": 5,
+      "openAccess": false,
+      "themes": [
+        "Nanohoops & macrocycles"
+      ]
+    },
+    {
+      "id": "W4390582153",
+      "year": 2024,
+      "title": "Organic fluorophore-substituted polyaza-[7]helicenes derived from 1,10-phenanthroline: Studying the chromophoric effect on fluorescence efficiency",
+      "authors": [
+        "Bommaramoni Yadagiri",
+        "Viney Kumar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Materials Advances",
+      "url": "https://doi.org/10.1039/d3ma01045g",
+      "citations": 5,
+      "openAccess": true,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    }
+  ]
+}

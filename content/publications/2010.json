@@ -1,0 +1,118 @@
+{
+  "year": 2010,
+  "papers": [
+    {
+      "id": "W2094314297",
+      "year": 2010,
+      "title": "Cross-coupling of Grignard reagents with alkyl halides or tosylates by the use of nickel or palladium containing perovskite",
+      "authors": [
+        "Surya Prakash Singh",
+        "Takanori Iwasaki",
+        "Jun Terao",
+        "Nobuaki Kambe"
+      ],
+      "venue": "Tetrahedron Letters",
+      "url": "https://doi.org/10.1016/j.tetlet.2010.12.011",
+      "citations": 20,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W1568889318",
+      "year": 2010,
+      "title": "A Novel and Facile Oxidation of D-glucose by N-bromophthalimide in the Presence of Chloro-complex of Ruthenium(III)",
+      "authors": [
+        "Ajaya Kumar Singh",
+        "Neerja Sachdev",
+        "Alpa Shrivastava",
+        "Yokraj Katre",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Synthesis and Reactivity in Inorganic Metal-Organic and Nano-Metal Chemistry",
+      "url": "https://doi.org/10.1080/15533174.2010.522664",
+      "citations": 7,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2090211927",
+      "year": 2010,
+      "title": "Carboxy-eosin As A Marker For Correlative Light - Electron Microscopic Imaging Of Newly Synthesized In Vivo DNA",
+      "authors": [
+        "Alexandre Roumenov Loukanov",
+        "Anatoliy Angelov",
+        "Saim Emin",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Advanced Materials Letters",
+      "url": "https://doi.org/10.5185/amlett.2010.5127",
+      "citations": 6,
+      "openAccess": true,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2130621740",
+      "year": 2010,
+      "title": "Synthesis Of Highly Soluble Phthalocyanine From A New Phthalonitrile Under Mild Conditions",
+      "authors": [
+        "Surya Prakash Singh",
+        "Saim Emin;Alexandre Loukanov"
+      ],
+      "venue": "Advanced Materials Letters",
+      "url": "https://doi.org/10.5185/amlett.2010.5126",
+      "citations": 5,
+      "openAccess": true,
+      "themes": [
+        "Catalysis & synthesis",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2009722239",
+      "year": 2010,
+      "title": "Kinetic study of the ruthenium(III)-catalyzed oxidation of glycine by N-bromophthalimide in acidic medium",
+      "authors": [
+        "Ajaya Kumar Singh",
+        "Bhawana Jain",
+        "Reena Negi",
+        "Yokraj Katre",
+        "Surya Prakash Singh",
+        "Virender K. Sharma"
+      ],
+      "venue": "Transition Metal Chemistry",
+      "url": "https://doi.org/10.1007/s11243-010-9342-5",
+      "citations": 15,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2145990635",
+      "year": 2010,
+      "title": "Kinetic Study of Oxidation of Valine by N-bromophthalimide in Presence of Iridium (III) Chloride as Homogenous Catalyst",
+      "authors": [
+        "Ajaya Kumar Singh",
+        "Bhawana Jain",
+        "Reena Negi",
+        "Yokraj Katre",
+        "Surya Prakash Singh",
+        "Virender K. Sharma"
+      ],
+      "venue": "Synthesis and Reactivity in Inorganic Metal-Organic and Nano-Metal Chemistry",
+      "url": "https://doi.org/10.3109/10799890903555681",
+      "citations": 8,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    }
+  ]
+}

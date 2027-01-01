@@ -1,0 +1,408 @@
+{
+  "year": 2014,
+  "papers": [
+    {
+      "id": "W2094480806",
+      "year": 2014,
+      "title": "Panchromatic Ru (II) Dipyrrins as NCS Free Sensitizers Showing Highest Efficiency for DSSCs",
+      "authors": [
+        "T. Swetha",
+        "S. Niveditha",
+        "K. Bhanuprakash",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Electrochimica Acta",
+      "url": "https://doi.org/10.1016/j.electacta.2014.11.198",
+      "citations": 17,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W1834648685",
+      "year": 2014,
+      "title": "Tuning of spectral response by co-sensitization in black-dye based dye-sensitized solar cell",
+      "authors": [
+        "Ashraful Islam",
+        "T. Swetha",
+        "Mohammad Rezaul Karim",
+        "Md. Akhtaruzzaman",
+        "Liyuan Han",
+        "Surya Prakash Singh"
+      ],
+      "venue": "physica status solidi (a)",
+      "url": "https://doi.org/10.1002/pssa.201431654",
+      "citations": 26,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2007596998",
+      "year": 2014,
+      "title": "CH3NH3PbI3 Perovskite Sensitized Solar Cells Using a D-A Copolymer as Hole Transport Material",
+      "authors": [
+        "Puvvala Nagarjuna",
+        "Kamatham Narayanaswamy",
+        "T. Swetha",
+        "G. Hanumantha Rao",
+        "Surya Prakash Singh",
+        "Ganesh Datt Sharma"
+      ],
+      "venue": "Electrochimica Acta",
+      "url": "https://doi.org/10.1016/j.electacta.2014.11.003",
+      "citations": 62,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2030437976",
+      "year": 2014,
+      "title": "Carbon-allotropes: synthesis methods, applications and future perspectives",
+      "authors": [
+        "P. S. Karthik",
+        "A. L. Himaja",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Carbon letters",
+      "url": "https://doi.org/10.5714/cl.2014.15.4.219",
+      "citations": 165,
+      "openAccess": true,
+      "themes": []
+    },
+    {
+      "id": "W2058830071",
+      "year": 2014,
+      "title": "New heteroleptic benzimidazole functionalized Ru-sensitizer showing the highest efficiency for dye-sensitized solar cells",
+      "authors": [
+        "T. Swetha",
+        "S. Niveditha",
+        "K. Bhanuprakash",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "Idriss M. Bedja",
+        "Reza‐Ali Fallahpour",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Inorganic Chemistry Communications",
+      "url": "https://doi.org/10.1016/j.inoche.2014.10.033",
+      "citations": 13,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2032652427",
+      "year": 2014,
+      "title": "Effect of the anchoring group in the performance of carbazole-phenothiazine dyads for dye-sensitized solar cells",
+      "authors": [
+        "Kankatala S. V. Gupta",
+        "Ji Zhang",
+        "Gabriele Marotta",
+        "Anil Reddy Marri",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "Filippo De Angelis",
+        "Malapaka Chandrasekharam",
+        "Mariachiara Pastore"
+      ],
+      "venue": "Dyes and Pigments",
+      "url": "https://doi.org/10.1016/j.dyepig.2014.09.032",
+      "citations": 41,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2033169775",
+      "year": 2014,
+      "title": "Synthesis of Carbon Dots from Kitchen Waste: Conversion of Waste to Value Added Product",
+      "authors": [
+        "A. L. Himaja",
+        "P. S. Karthik",
+        "Bojja Sreedhar",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Fluorescence",
+      "url": "https://doi.org/10.1007/s10895-014-1465-1",
+      "citations": 166,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis",
+        "Inks, dots & electronics"
+      ]
+    },
+    {
+      "id": "W1986450970",
+      "year": 2014,
+      "title": "Cu-implanted ZnO nanorods array film: An aqueous synthetic approach",
+      "authors": [
+        "Ajaya Kumar Singh",
+        "Gautam Sheel Thool",
+        "Rachhpal Singh",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Journal of Alloys and Compounds",
+      "url": "https://doi.org/10.1016/j.jallcom.2014.08.104",
+      "citations": 10,
+      "openAccess": false,
+      "themes": []
+    },
+    {
+      "id": "W2033466339",
+      "year": 2014,
+      "title": "Highly conjugated electron rich thiophene antennas on phenothiazine and phenoxazine-based sensitizers for dye sensitized solar cells",
+      "authors": [
+        "Anil Reddy Marri",
+        "Vinayak Botla",
+        "Suresh Thogiti",
+        "S. Niveditha",
+        "K. Bhanuprakash",
+        "Surya Prakash Singh",
+        "Ashraful Islam",
+        "Liyuan Han",
+        "Malapaka Chandrasekharam"
+      ],
+      "venue": "Synthetic Metals",
+      "url": "https://doi.org/10.1016/j.synthmet.2014.06.009",
+      "citations": 58,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W1984324579",
+      "year": 2014,
+      "title": "Synthesis and photovoltaic properties of D–A–D type small molecules containing diketopyrrolopyrrole (DPP) acceptor central unit with different donor terminal units",
+      "authors": [
+        "Malapaka Chandrasekharam",
+        "Anil Reddy Marri",
+        "Ganesh Koyyada",
+        "Ganesh Datt Sharma",
+        "Surya Prakash Singh",
+        "J. Laxmikanth Rao"
+      ],
+      "venue": "Organic Electronics",
+      "url": "https://doi.org/10.1016/j.orgel.2014.05.033",
+      "citations": 20,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2332313908",
+      "year": 2014,
+      "title": "Effect of Incorporation of Squaraine Dye on the Photovoltaic Response of Bulk Heterojunction Solar Cells Based on P3HT:PC70BM Blend",
+      "authors": [
+        "Boddu Ananda Rao",
+        "M. Sasi Kumar",
+        "Gangala Sivakumar",
+        "Surya Prakash Singh",
+        "K. Bhanuprakash",
+        "V. Jayathirtha Rao",
+        "Ganesh Datt Sharma"
+      ],
+      "venue": "ACS Sustainable Chemistry & Engineering",
+      "url": "https://doi.org/10.1021/sc500276u",
+      "citations": 36,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W1516628539",
+      "year": 2014,
+      "title": "Near Infrared Organic Semiconducting Materials for Bulk Heterojunction and Dye‐Sensitized Solar Cells",
+      "authors": [
+        "Surya Prakash Singh",
+        "Ganesh Datt Sharma"
+      ],
+      "venue": "The Chemical Record",
+      "url": "https://doi.org/10.1002/tcr.201300041",
+      "citations": 25,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2103645577",
+      "year": 2014,
+      "title": "Evolution of BODIPY Dyes as Potential Sensitizers for Dye‐Sensitized Solar Cells",
+      "authors": [
+        "Surya Prakash Singh",
+        "Thumuganti Gayathri"
+      ],
+      "venue": "European Journal of Organic Chemistry",
+      "url": "https://doi.org/10.1002/ejoc.201400093",
+      "citations": 218,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2321871090",
+      "year": 2014,
+      "title": "The Cobalt-Catalyzed Cross-Coupling Reaction of Alkyl Halides with Alkyl Grignard Reagents: A New Route to Constructing Quaternary Carbon Centers",
+      "authors": [
+        "Nobuaki Kambe",
+        "Takanori Iwasaki",
+        "Hiroaki Takagawa",
+        "Kanako Okamoto",
+        "Surya Prakash Singh",
+        "Hitoshi Kuniyasu"
+      ],
+      "venue": "Synthesis",
+      "url": "https://doi.org/10.1055/s-0033-1341152",
+      "citations": 26,
+      "openAccess": false,
+      "themes": [
+        "Catalysis & synthesis"
+      ]
+    },
+    {
+      "id": "W2316053151",
+      "year": 2014,
+      "title": "Low Temperature Mn Doped ZnO Nanorod Array: Synthesis and Its Photoluminescence Behavior",
+      "authors": [
+        "Ajaya Kumar Singh",
+        "Gautam Sheel Thool",
+        "Prakriti Ranjan Bangal",
+        "Sunkara Sakunthala Madhavendra",
+        "Surya Prakash Singh"
+      ],
+      "venue": "Industrial & Engineering Chemistry Research",
+      "url": "https://doi.org/10.1021/ie500077v",
+      "citations": 65,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2078988074",
+      "year": 2014,
+      "title": "Stepwise co-sensitization as a useful tool for enhancement of power conversion efficiency of dye-sensitized solar cells: The case of an unsymmetrical porphyrin dyad and a metal-free organic dye",
+      "authors": [
+        "Ganesh Datt Sharma",
+        "Galateia E. Zervaki",
+        "Panagiotis A. Angaridis",
+        "Alexandra Vatikioti",
+        "Kankatala S. V. Gupta",
+        "Thumuganti Gayathri",
+        "Puvvala Nagarjuna",
+        "Surya Prakash Singh",
+        "Malapaka Chandrasekharam",
+        "Ajita Banthiya",
+        "K. Bhanuprakash",
+        "Andreas Petrou",
+        "Athanassios Georgios Coutsolelos"
+      ],
+      "venue": "Organic Electronics",
+      "url": "https://doi.org/10.1016/j.orgel.2014.03.033",
+      "citations": 51,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2156846970",
+      "year": 2014,
+      "title": "Organometal halide perovskites as useful materials in sensitized solar cells",
+      "authors": [
+        "Surya Prakash Singh",
+        "Puvvala Nagarjuna"
+      ],
+      "venue": "Dalton Transactions",
+      "url": "https://doi.org/10.1039/c3dt53503g",
+      "citations": 109,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2081124763",
+      "year": 2014,
+      "title": "Efficient organic–inorganic hybrid perovskite solar cells processed in air",
+      "authors": [
+        "Madhu Seetharaman S",
+        "Puvvala Nagarjuna",
+        "Pendyala Naresh Kumar",
+        "Surya Prakash Singh",
+        "Melepurath Deepa",
+        "Manoj A. G. Namboothiry"
+      ],
+      "venue": "Physical Chemistry Chemical Physics",
+      "url": "https://doi.org/10.1039/c4cp03726j",
+      "citations": 72,
+      "openAccess": true,
+      "themes": [
+        "Solar & energy"
+      ]
+    },
+    {
+      "id": "W2071152681",
+      "year": 2014,
+      "title": "Metal-free organic dyes containing thiadiazole unit for dye-sensitized solar cells: a combined experimental and theoretical study",
+      "authors": [
+        "Gangala Siva Kumar",
+        "Kola Srinivas",
+        "Balaiah Shanigaram",
+        "Bharath Dyaga",
+        "Surya Prakash Singh",
+        "K. Bhanuprakash",
+        "V. Jayathirtha Rao",
+        "Ashraful Islam",
+        "Liyuan Han"
+      ],
+      "venue": "RSC Advances",
+      "url": "https://doi.org/10.1039/c3ra47330a",
+      "citations": 22,
+      "openAccess": false,
+      "themes": [
+        "Solar & energy",
+        "Dyes & sensing"
+      ]
+    },
+    {
+      "id": "W2135346448",
+      "year": 2014,
+      "title": "meso-Substituted BODIPY fluorescent probes for cellular bio-imaging and anticancer activity",
+      "authors": [
+        "Thumuganti Gayathri",
+        "Ayan Kumar Barui",
+        "Suthari Prashanthi",
+        "Chitta Ranjan Patra",
+        "Surya Prakash Singh"
+      ],
+      "venue": "RSC Advances",
+      "url": "https://doi.org/10.1039/c4ra07424f",
+      "citations": 39,
+      "openAccess": false,
+      "themes": [
+        "Dyes & sensing"
+      ]
+    }
+  ]
+}
